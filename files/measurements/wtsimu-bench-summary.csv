@@ -1,0 +1,9 @@
+---
+layout: none
+sitemap: false
+---
+run,stage,date,requested_hz,configured_rates_hz,recorded_samples,outcome,continuous_capture_pass,recording_complete
+{%- assign study = site.data.measurements.wtsimu %}
+{%- for run in study.runs %}
+{{ run.run }},{{ run.stage }},{{ study.date }},{{ run.requested_hz }},{{ run.rates_hz | join: "|" }},{{ run.samples }},{{ run.outcome }},{{ run.continuous_pass }},{{ run.recording_complete }}
+{%- endfor %}

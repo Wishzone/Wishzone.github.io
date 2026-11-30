@@ -12,6 +12,7 @@
 {% assign chinese_url = english_url | prepend: "/zh" %}
 {% assign localized_home = language_root | append: "/" %}
 {% assign localized_projects = language_root | append: "/portfolio/" %}
+{% assign localized_measurements = language_root | append: "/measurements/" %}
 <!doctype html>
 <html lang="{{ page_language }}">
 <head>
@@ -38,6 +39,7 @@
       <nav class="site-nav" aria-label="{{ labels.navigation }}">
         <a href="{{ localized_home | relative_url }}#research">{{ labels.research }}</a>
         <a href="{{ localized_projects | relative_url }}"{% if page.url == localized_projects %} aria-current="page"{% endif %}>{{ labels.projects }}</a>
+        <a href="{{ localized_measurements | relative_url }}"{% if page.url == localized_measurements %} aria-current="page"{% endif %}>{{ labels.measurements }}</a>
         <a href="{{ localized_home | relative_url }}#contact">{{ labels.contact }}</a>
       </nav>
       <div class="header-controls">

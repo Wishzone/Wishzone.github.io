@@ -1,5 +1,6 @@
 - slug: pwts
   name: PWTS
+  measurement_anchor: pwts
   featured: true
   photos: [pwts_dual_node, pwts_assembly, pwts_test_bench, pwts_board_bring_up]
   en:
@@ -14,6 +15,7 @@
     tags: [FPGA, SDR, 时间传递]
 - slug: wtsimu
   name: WTSIMU
+  measurement_anchor: wtsimu
   en:
     title: Synchronized wireless inertial sensing
     summary: A multi-node six-axis IMU system with shared firmware, a BLE gateway, and a cross-platform data acquisition application.

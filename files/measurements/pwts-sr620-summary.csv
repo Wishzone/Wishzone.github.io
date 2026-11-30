@@ -1,0 +1,8 @@
+---
+layout: none
+sitemap: false
+---
+metric,value
+{%- for field in site.data.measurements.pwts %}
+{{ field[0] }},{{ field[1] }}
+{%- endfor %}

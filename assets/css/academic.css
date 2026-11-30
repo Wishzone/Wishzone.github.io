@@ -320,3 +320,68 @@ h1, .section-heading h2, .contact-panel h2, .featured-project h2, .prose h2 {
 @media (max-width: 34rem) {
   .project-grid, .research-photo-grid { grid-template-columns: 1fr; }
 }
+
+.measurement-intro { margin-bottom: clamp(2rem, 5vw, 3.6rem); }
+.measurement-section > p { max-width: 62rem; }
+.measurement-meta {
+  margin: .1rem 0 .65rem;
+  color: var(--accent);
+  font-size: .84rem;
+  font-weight: 650;
+}
+.measurement-metrics {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: .85rem;
+  margin: 1.1rem 0;
+}
+.measurement-metrics > div {
+  padding: .85rem 1rem;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: var(--surface);
+}
+.measurement-metrics dt { color: var(--muted); font-size: .82rem; }
+.measurement-metrics dd {
+  margin: .2rem 0 0;
+  color: var(--accent);
+  font: 650 clamp(1.45rem, 3vw, 2.25rem)/1.15 var(--heading-font);
+  font-variant-numeric: tabular-nums;
+}
+.measurement-metrics dd span { font: 600 .75rem/1 var(--body-font); }
+.measurement-figure {
+  margin: 0;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: var(--surface);
+}
+.measurement-figure a, .measurement-figure img { display: block; }
+.measurement-figure img { width: 100%; height: auto; border-radius: 5px 5px 0 0; }
+.measurement-figure figcaption, .measurement-note { font-size: .86rem; color: var(--muted); }
+.measurement-figure figcaption { padding: .7rem .95rem; }
+.measurement-figure figcaption a { display: inline-block; margin-inline-start: .6rem; font-weight: 650; }
+.measurement-note { margin: .7rem 0; }
+.measurement-download a { font-size: .88rem; font-weight: 650; text-decoration: none; }
+.measurement-download a:hover { text-decoration: underline; }
+.measurement-table-wrap { overflow-x: auto; border: 1px solid var(--line); border-radius: 6px; }
+.measurement-table {
+  width: 100%;
+  min-width: 23rem;
+  border-collapse: collapse;
+  background: var(--surface);
+  text-align: left;
+  font-size: .87rem;
+  font-variant-numeric: tabular-nums;
+}
+.measurement-table th, .measurement-table td { padding: .55rem .8rem; }
+.measurement-table thead { background: var(--accent-soft); }
+.measurement-table tbody tr + tr { border-top: 1px solid var(--line); }
+.measurement-outcome { color: var(--accent); font-weight: 650; }
+.measurement-outcome--pause, .measurement-outcome--stop_fault { color: var(--ink); }
+
+@media (max-width: 34rem) {
+  .measurement-metrics { gap: .35rem; }
+  .measurement-metrics > div, .measurement-table th, .measurement-table td { padding: .55rem .45rem; }
+  .measurement-table { min-width: 0; font-size: .78rem; }
+  .measurement-table th, .measurement-table td { padding-inline: .32rem; }
+}

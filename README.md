@@ -8,6 +8,7 @@ Jekyll 站点，展示无线时间同步、网络化感知与边缘推理方向�
 - 修改项目摘要、进展或关键词时，编辑 [项目资料](_data/projects.yml) 对应项目的两种语言。
 - 修改项目正文时，对照编辑 `_portfolio/<slug>.md` 和 `_portfolio/zh/<slug>.md`，共用 `project_key`。
 - 研究照片放在 `images/research/`，图片尺寸、替代文字和双语图注放在 [照片资料](_data/research_photos.yml)。项目资料中的 `photos` 决定详情页图集，首页重点项目使用其中第一张作为封面。
+- 修改测试数据时，编辑 [实测汇总](_data/measurements.yml) 和 [双语说明](_data/measurement_text.yml)。页面及 CSV 下载共用同一份汇总，图表在 `images/measurements/`。
 - 更新姓名、头像和联系信息时，编辑 [站点配置](_config.yml) 的 `author`。公开论文、教育经历和 CV 的资料需求见 [个人资料清单](PROFILE_CONTENT_CHECKLIST.md)。
 
 新增项目时，在项目资料中添加一个 `slug`，再按现有项目创建两篇详情。两篇的 `permalink` 保持相同路径结构，由页眉自动生成语言切换链接。

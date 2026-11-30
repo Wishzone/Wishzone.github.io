@@ -1,6 +1,8 @@
 en:
   research: Research
   projects: Projects
+  measurements: Test data
+  view_measurements: View test data
   contact: Contact
   language: Language
   navigation: Main navigation
@@ -37,6 +39,8 @@ en:
 zh:
   research: 研究方向
   projects: 研究项目
+  measurements: 测试数据
+  view_measurements: 查看测试数据
   contact: 联系
   language: 语言
   navigation: 主导航

@@ -13,6 +13,13 @@ layout: academic
     <p class="project-card-name">{{ project.name }}</p>
     <h1>{{ entry.title }}</h1>
     <p>{{ entry.summary }}</p>
+    {% if project.measurement_anchor %}
+    {% assign measurements_path = "/measurements/" %}
+    {% if language_key == "zh" %}{% assign measurements_path = "/zh/measurements/" %}{% endif %}
+    <div class="contact-links">
+      <a href="{{ measurements_path | relative_url }}#{{ project.measurement_anchor }}">{{ labels.view_measurements }} <span aria-hidden="true">↗</span></a>
+    </div>
+    {% endif %}
   </header>
   <div class="detail-grid">
     <div class="prose">

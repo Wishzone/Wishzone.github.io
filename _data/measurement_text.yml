@@ -1,0 +1,71 @@
+en:
+  introduction: Instrument measurements and bench tests for the PWTS and WTSIMU prototypes. Download the summary data for each experiment below.
+  pwts_title: PWTS · SR620 timing measurements
+  pwts_setup: Channel A was the GNSS reference 1PPS and channel B was the PWTS output 1PPS. The SR620 used its internal timebase. The pairing follows the original instrument and board event order.
+  phase_caption: The upper trace shows the measured time intervals. The lower trace shows consecutive differences within the same window.
+  phase_scope: The time intervals retain the fixed offset between the two measured signals. The reference and signal paths contribute uncalibrated delays, so the results characterize relative timing on this bench.
+  samples_in_window: Paired readings
+  phase_spread: Interval standard deviation
+  phase_range: Interval peak-to-peak
+  mean: Mean time interval
+  missed: Missing
+  invalid: Invalid
+  excluded: Excluded
+  firmware: Firmware
+  warmup: Preceding warm-up
+  excursions: Differences above 2 ns in magnitude
+  wtsimu_title: WTSIMU · Multi-node bench tests
+  wtsimu_setup: A gateway and two sensor nodes collected six-axis IMU data with a mobile client. Runs used two firmware stages, A and B. The table includes continuous captures, protection pauses, and a fault when stopping.
+  wtsimu_scope: Recording completeness was checked by comparing raw frames, CSV rows and session close-out counts. External synchronization accuracy and operation across longer sessions remain under evaluation.
+  sessions: Sessions
+  recorded: Recorded samples
+  continuous_passes: Continuous captures
+  complete: Complete recordings
+  run: Run
+  requested: Request (Hz)
+  rates: Rates (Hz)
+  samples: Samples
+  enlarge: Open full-size chart
+  result: Outcome
+  download: Download CSV summary
+  project: Project details
+  outcomes:
+    continuous: Continuous
+    pause: Protection pause
+    stop_fault: Stop fault
+
+zh:
+  introduction: PWTS 和 WTSIMU 原型的仪器测量与台架试验。下方提供对应的数据汇总下载。
+  pwts_title: PWTS · SR620 时序实测
+  pwts_setup: SR620 A 路接 GNSS 参考 1PPS，B 路接 PWTS 输出 1PPS，仪器使用内置时基。仪器读数沿用原实验的板端事件顺序配对。
+  phase_caption: 上图为实测时间差，下图为同一窗口内相邻读数的差值。
+  phase_scope: 时间差保留两路信号间的固定偏置。参考与信号路径均含未校准延迟，因此结果描述本次台架条件下的相对时序。
+  samples_in_window: 配对观测
+  phase_spread: 时间差标准差
+  phase_range: 时间差峰峰值
+  mean: 平均时间差
+  missed: 缺样
+  invalid: 无效
+  excluded: 剔除
+  firmware: 固件
+  warmup: 前置预热
+  excursions: 绝对值超过 2 ns 的相邻变化
+  wtsimu_title: WTSIMU · 多节点采集台架试验
+  wtsimu_setup: 一台网关和两个传感节点连接手机端，采集六轴 IMU 数据。台架覆盖 A、B 两个固件阶段，表中保留连续通过、保护暂停和停止异常的场次。
+  wtsimu_scope: 记录完整性通过原始帧、CSV 和会话结束计数交叉核对。基于独立时基的同步准确度和更长时间连续采集仍在验证中。
+  sessions: 测试场次
+  recorded: 已记录样本
+  continuous_passes: 连续采集通过
+  complete: 记录完整
+  run: 场次
+  requested: 请求（Hz）
+  rates: 配置（Hz）
+  samples: 样本数
+  enlarge: 查看大图
+  result: 结果
+  download: 下载 CSV 汇总
+  project: 项目详情
+  outcomes:
+    continuous: 连续通过
+    pause: 保护暂停
+    stop_fault: 停止异常
