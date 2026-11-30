@@ -1,40 +1,62 @@
-- slug: hider
-  number: "01"
-  name: Hider
-  field: 嵌入式产品
-  headline: 让运动感知与蓝牙交互协同工作
-  summary: 基于自研 PCB、nRF54L15 与六轴 IMU 的低功耗感知设备，连接固件、BLE HID 与授权服务。
-  status: 固件与服务流程已实现
-  tags: [nRF54L15, Zephyr, BLE HID]
-- slug: wtsimu
-  number: "02"
-  name: WTSIMU
-  field: 无线传感器
-  headline: 多节点无线惯性数据采集
-  summary: 面向多节点同步采集的无线六轴 IMU 系统，包含通用固件、BLE 网关与跨平台上位机。
-  status: 软件验证完成，真机联测进行中
-  tags: [IMU, BLE, Flutter]
 - slug: pwts
-  number: "03"
   name: PWTS
-  field: 无线时间同步
-  headline: 在无线链路上对齐时间
-  summary: 基于 FPGA SDR 的高精度无线时间同步研究，围绕硬件时间戳、到达时间估计与时钟控制展开。
-  status: 原型与双板实验进行中
-  tags: [FPGA, SDR, 时间同步]
-- slug: yolo
-  number: "04"
-  name: YOLO
-  field: 计算机视觉
-  headline: 从数据集到边缘端模型
-  summary: 构建目标检测训练与部署流程，覆盖数据整理、模型训练、ONNX 导出和 RKNN 转换。
-  status: 训练与导出流程验证中
-  tags: [YOLO26, ONNX, RKNN]
+  featured: true
+  photos: [pwts_dual_node, pwts_assembly, pwts_test_bench, pwts_board_bring_up]
+  en:
+    title: Wireless time synchronization with FPGA SDRs
+    summary: A bidirectional wireless testbed for hardware timestamping, sub-cycle arrival-time estimation, and clock discipline.
+    status: Dual-board prototype and timing measurements
+    tags: [FPGA, SDR, Time transfer]
+  zh:
+    title: 基于 FPGA SDR 的无线时间同步
+    summary: 搭建双向无线实验平台，研究硬件时间戳、亚时钟周期到达时间估计与时钟驯服。
+    status: 双板原型与时序测量
+    tags: [FPGA, SDR, 时间传递]
+- slug: wtsimu
+  name: WTSIMU
+  en:
+    title: Synchronized wireless inertial sensing
+    summary: A multi-node six-axis IMU system with shared firmware, a BLE gateway, and a cross-platform data acquisition application.
+    status: Multi-node bench tests documented
+    tags: [IMU, BLE, Flutter]
+  zh:
+    title: 多节点无线惯性数据采集
+    summary: 面向多节点同步采集的无线六轴 IMU 系统，包含通用固件、BLE 网关与跨平台上位机。
+    status: 已开展多节点台架测试
+    tags: [IMU, BLE, Flutter]
+- slug: hider
+  name: Hider
+  en:
+    title: Low-power motion sensing and BLE interaction
+    summary: A custom nRF54L15 and six-axis IMU device that combines motion-triggered input with BLE HID and device provisioning.
+    status: Firmware and service workflows implemented
+    tags: [nRF54L15, Zephyr, BLE HID]
+  zh:
+    title: 低功耗运动感知与蓝牙交互
+    summary: 基于自研 PCB、nRF54L15 与六轴 IMU 的感知设备，结合动作识别、BLE HID 交互与设备授权。
+    status: 固件与服务流程已实现
+    tags: [nRF54L15, Zephyr, BLE HID]
 - slug: mssp
-  number: "05"
   name: MSSP
-  field: 边缘智能
-  headline: 探索端云协同推测解码
-  summary: 基于 SpecEdge 工程开展端云协同推测解码实验，研究候选树调整、调度与评测方法。
-  status: 研究原型
-  tags: [LLM, 推测解码, 端云协同]
+  en:
+    title: Client–server speculative decoding
+    summary: A SpecEdge-based research prototype exploring candidate-tree adaptation and scheduling for distributed language-model inference.
+    status: Research prototype and experimental evaluation
+    tags: [LLM, Speculative decoding, Edge inference]
+  zh:
+    title: 端云协同推测解码
+    summary: 基于 SpecEdge 开展端云协同推理实验，研究候选树调整、请求调度与评测方法。
+    status: 研究原型与实验评估
+    tags: [LLM, 推测解码, 边缘推理]
+- slug: yolo
+  name: YOLO
+  en:
+    title: Object detection for edge deployment
+    summary: A workflow for dataset review, model training, ONNX export, and RKNN conversion on the path to device deployment.
+    status: Small-scale training and export verified
+    tags: [YOLO26, ONNX, RKNN]
+  zh:
+    title: 面向边缘部署的目标检测
+    summary: 串联数据集审查、模型训练、ONNX 导出与 RKNN 转换，为设备端部署做准备。
+    status: 小样本训练与导出已验证
+    tags: [YOLO26, ONNX, RKNN]

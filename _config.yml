@@ -7,12 +7,12 @@
 # server process.
 
 # Basic Site Settings
-locale                   : "zh-CN"
+locale                   : "en-US"
 site_theme               : "default" # Currently available options are "default", "air"
-title                    : "Wishzone - Academic Portfolio"
+title                    : "Wishzone"
 title_separator          : "-"
 name                     : &name "Wishzone"
-description              : &description "Wishzone 的学术主页：无线时间同步、嵌入式感知与边缘智能研究。"
+description              : &description "Wishzone’s academic portfolio in wireless time synchronization, embedded sensing, and edge inference."
 url                      : https://wishzone.github.io # The base hostname & protocol for your site e.g. "https://[your GitHub username].github.io",
                                                            # or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
@@ -190,6 +190,8 @@ exclude:
   - package.json*
   - Rakefile
   - README
+  - README.md
+  - PROFILE_CONTENT_CHECKLIST.md
   - tmp
   - vendor
 keep_files:

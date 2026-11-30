@@ -1,21 +1,22 @@
 ---
 layout: project
-title: "MSSP"
-description: "基于 SpecEdge 的端云协同推测解码研究原型。"
+lang: en
+title: "MSSP · Client–Server Speculative Decoding"
+description: "A SpecEdge-based prototype for exploring distributed speculative decoding and evaluation."
 project_key: mssp
 permalink: /portfolio/mssp/
 ---
 
-## 项目概述
+## Research question
 
-MSSP 是围绕大语言模型端云协同推理展开的研究原型。项目以 SpecEdge 工程为基础，探索客户端草稿生成与服务端验证之间的调度、候选树组织，以及网络和算力约束下的性能评估。
+How should draft generation and verification be scheduled across a client and server when network and compute resources vary? MSSP uses the SpecEdge project as its starting point to examine how candidate-tree construction and scheduling affect inference latency and throughput.
 
-## 研究与实现
+## System implementation
 
-- 在现有推测解码框架上扩展候选树与采样质量控制策略，研究不同负载下的自适应参数。
-- 梳理客户端与服务端的实验配置、请求调度和推理日志，比较不同方案的延时与吞吐口径。
-- 构建交互式客户端与基线评测脚本，支持对单请求和多客户端场景进行实验。
+- Extended candidate-tree and sampling-quality controls in the existing speculative decoding framework to explore adaptation across workloads.
+- Organized client and server configurations, request scheduling, and inference logs for comparison across runs.
+- Built an interactive client and baseline evaluation scripts for single-request and multi-client experiments.
 
-## 当前进展
+## Experimental status
 
-当前是算法与系统联合评估阶段。页面不引用未经统一实验条件复核的加速比；项目基于现有开源工程开展，相关原始工作归其作者所有。
+The system is a research prototype. Evaluation focuses on comparisons under matched workloads and network conditions. The original SpecEdge work is credited to its authors.

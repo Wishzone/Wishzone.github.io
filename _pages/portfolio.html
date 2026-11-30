@@ -1,24 +1,9 @@
 ---
-layout: archive
-title: "研究项目"
-description: "Wishzone 的无线时间同步、嵌入式感知与边缘智能项目。"
+layout: academic
+lang: en
+title: "Research projects"
+description: "Research prototypes and experiments by Wishzone in wireless timing, networked sensing, and edge computing."
 permalink: /portfolio/
-author_profile: true
 ---
 
-<div class="academic-portfolio">
-  <p class="academic-portfolio__intro">以下项目覆盖无线时间同步、嵌入式传感、计算机视觉与端云协同推理。各详情页记录研究问题、实现工作和当前进展。</p>
-  <ol class="academic-project-list academic-project-list--archive">
-    {% for project in site.data.projects %}
-    <li>
-      <span class="academic-project-list__number">{{ project.number }}</span>
-      <div>
-        <p class="academic-project-list__field">{{ project.field }}</p>
-        <h2><a href="{{ '/portfolio/' | append: project.slug | append: '/' | relative_url }}">{{ project.name }} <span aria-hidden="true">↗</span></a></h2>
-        <p>{{ project.summary }}</p>
-        <span class="academic-project-list__meta">{{ project.status }} · {{ project.tags | join: ' / ' }}</span>
-      </div>
-    </li>
-    {% endfor %}
-  </ol>
-</div>
+{% include academic-archive.html %}

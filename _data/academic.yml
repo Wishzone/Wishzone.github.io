@@ -1,0 +1,71 @@
+en:
+  research: Research
+  projects: Projects
+  contact: Contact
+  language: Language
+  navigation: Main navigation
+  skip: Skip to content
+  theme: Dark mode
+  affiliation: Beihang University
+  location: China
+  title: Wireless timing and embedded sensing
+  intro: I work on wireless time synchronization, networked sensors, and edge inference. I build prototypes across FPGA logic, embedded firmware, and host software, then use hardware measurements to test their behavior.
+  email: Email
+  personal_site: Personal website
+  selected: Selected projects
+  all_projects: All projects
+  featured: Featured research
+  project_link: Project details
+  archive_intro: Systems and experiments in wireless timing, networked sensing, and edge computing.
+  back: All projects
+  study: Project status
+  methods: Tools and methods
+  contact_intro: For research discussions or collaboration, email me at
+  lab_photos: Prototypes and bench work
+  hardware_photos: Hardware and test setup
+  research_areas:
+    - title: Wireless time synchronization
+      summary: Hardware timestamping, burst arrival-time estimation, and clock discipline over bidirectional SDR links.
+      projects: [pwts]
+    - title: Networked sensing
+      summary: Low-power inertial sensing, shared timelines for wireless nodes, and reliable data acquisition.
+      projects: [wtsimu, hider]
+    - title: Edge intelligence
+      summary: Model deployment on edge devices and speculative decoding across client and server.
+      projects: [mssp, yolo]
+
+zh:
+  research: 研究方向
+  projects: 研究项目
+  contact: 联系
+  language: 语言
+  navigation: 主导航
+  skip: 跳到正文
+  theme: 深色模式
+  affiliation: 北京航空航天大学
+  location: 中国
+  title: 无线授时与嵌入式感知
+  intro: 我关注无线时间同步、网络化传感和边缘推理。从 FPGA 逻辑、嵌入式固件到上位机软件，我搭建原型系统，并通过硬件实测检验系统行为。
+  email: 电子邮件
+  personal_site: 个人网站
+  selected: 代表项目
+  all_projects: 全部项目
+  featured: 重点研究
+  project_link: 项目详情
+  archive_intro: 无线授时、网络化传感与边缘计算方向的系统原型和实验。
+  back: 全部项目
+  study: 当前进展
+  methods: 工具与方法
+  contact_intro: 学术交流或项目合作，欢迎发送邮件至
+  lab_photos: 实物原型与实验台架
+  hardware_photos: 硬件与实验布置
+  research_areas:
+    - title: 无线时间同步
+      summary: 研究双向 SDR 链路中的硬件时间戳、突发信号到达时间估计和时钟驯服。
+      projects: [pwts]
+    - title: 网络化感知
+      summary: 研究低功耗惯性传感、无线多节点时间对齐和可靠数据采集。
+      projects: [wtsimu, hider]
+    - title: 边缘智能
+      summary: 探索边缘设备的模型部署和端云协同推测解码。
+      projects: [mssp, yolo]

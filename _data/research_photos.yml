@@ -1,0 +1,66 @@
+pwts_dual_node:
+  file: pwts-dual-node.webp
+  small: pwts-dual-node-small.webp
+  small_width: 680
+  width: 1360
+  height: 773
+  en:
+    title: PWTS dual-node prototype
+    alt: Two assembled PWTS nodes with timing boards, radio connectors, and coaxial leads on a work mat.
+    caption: Two FPGA SDR nodes fitted with custom timing expansion boards for bidirectional time-transfer experiments.
+  zh:
+    title: PWTS 双节点原型
+    alt: 工作垫上的两台 PWTS 节点，带有授时扩展板、射频接口和同轴引线。
+    caption: 两台 FPGA SDR 节点搭载自研授时扩展板，用于双向时间传递实验。
+
+pwts_assembly:
+  file: pwts-assembly.webp
+  width: 1200
+  height: 889
+  en:
+    title: SDR and timing expansion board
+    alt: Close-up of a PWTS node with a green expansion board below the SDR heat sink.
+    caption: The assembled prototype brings the SDR, GNSS receiver, and clock inputs and outputs onto one node.
+  zh:
+    title: SDR 与授时扩展板
+    alt: PWTS 节点近照，SDR 散热器下方安装了绿色授时扩展板。
+    caption: 单节点集成软件无线电、GNSS 接收机以及参考时钟输入输出接口。
+
+pwts_test_bench:
+  file: pwts-test-bench.webp
+  width: 1150
+  height: 415
+  en:
+    title: Timing test bench
+    alt: Two connected PWTS prototypes on a test bench with coaxial leads and measurement equipment.
+    caption: Two radio assemblies connected on the bench for timing signal checks.
+  zh:
+    title: 授时实验台架
+    alt: 两台 PWTS 原型在实验台上通过同轴线接入测量设备。
+    caption: 双节点台架接线，用于检查时钟与时序信号。
+
+pwts_board_bring_up:
+  file: pwts-board-bring-up.webp
+  width: 1150
+  height: 835
+  en:
+    title: Board bring-up
+    alt: A powered PWTS board under test, with signal probes and a USB-connected development module attached.
+    caption: Bench bring-up with access to board signals and debug interfaces.
+  zh:
+    title: 板级上电调试
+    alt: 已上电的 PWTS 板卡接有信号探头和 USB 开发模块。
+    caption: 使用探头与调试接口检查板级信号和上电状态。
+
+compact_boards:
+  file: compact-circuit-boards.webp
+  width: 1150
+  height: 731
+  en:
+    title: Compact circuit boards
+    alt: Four small circular boards held in a palm, with component and coin-cell holder sides visible.
+    caption: Component-side and battery-side views of compact coin-cell prototypes.
+  zh:
+    title: 小型电路板原型
+    alt: 手心里的四块圆形小板，可见元件面和纽扣电池座。
+    caption: 纽扣电池供电小型原型的元件面与电池面实物。

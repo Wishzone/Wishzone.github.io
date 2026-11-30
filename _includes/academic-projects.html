@@ -1,0 +1,12 @@
+<div class="project-grid">
+  {% for project in include.projects %}
+    {% assign entry = project[include.language_key] %}
+    {% assign project_url = include.root | append: "/portfolio/" | append: project.slug | append: "/" %}
+    <article class="project-card">
+      <p class="project-card-name">{{ project.name }}</p>
+      <{{ include.heading }}><a href="{{ project_url | relative_url }}">{{ entry.title }} <span aria-hidden="true">↗</span></a></{{ include.heading }}>
+      <p>{{ entry.summary }}</p>
+      <p class="project-card-status">{{ entry.status }}</p>
+    </article>
+  {% endfor %}
+</div>

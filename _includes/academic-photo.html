@@ -1,0 +1,16 @@
+{% assign photo = include.photo %}
+{% assign photo_text = photo[include.language_key] %}
+{% assign full_path = "/images/research/" | append: photo.file %}
+{% assign photo_link = include.link | default: full_path %}
+<figure class="research-photo{% if include.caption == false %} research-photo--cover{% endif %}">
+  <a href="{{ photo_link | relative_url }}">
+    <img src="{{ full_path | relative_url }}"
+      {% if photo.small %}srcset="{{ '/images/research/' | append: photo.small | relative_url }} {{ photo.small_width }}w, {{ full_path | relative_url }} {{ photo.width }}w"
+      sizes="(max-width: 48rem) calc(100vw - 4.5rem), 34rem"{% endif %}
+      width="{{ photo.width }}" height="{{ photo.height }}"
+      alt="{{ photo_text.alt | escape }}" loading="{{ include.loading | default: 'lazy' }}" decoding="async">
+  </a>
+  {% unless include.caption == false %}
+    <figcaption><strong>{{ photo_text.title }}</strong><span>{{ photo_text.caption }}</span></figcaption>
+  {% endunless %}
+</figure>

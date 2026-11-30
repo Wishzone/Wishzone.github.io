@@ -1,21 +1,24 @@
 ---
 layout: project
-title: "WTSIMU"
-description: "多节点无线六轴 IMU 采集系统。"
+lang: en
+title: "WTSIMU · Synchronized Inertial Sensing"
+description: "A wireless multi-node inertial sensing system with BLE acquisition and a cross-platform host application."
 project_key: wtsimu
 permalink: /portfolio/wtsimu/
 ---
 
-## 项目概述
+## Research question
 
-WTSIMU 面向多节点惯性数据采集。系统使用 nRF54L15 与 LSM6DSV16X，采用统一固件管理节点与网关角色；设计目标是一台网关连接最多 7 台采集节点，并在共享时间轴上组织六轴数据。
+How can a gateway collect inertial data from multiple wireless nodes and organize the streams on a common timeline? WTSIMU uses an nRF54L15 and LSM6DSV16X, with shared firmware for gateway and sensor roles. The design targets up to seven sensor nodes per gateway.
 
-## 研究与实现
+## System implementation
 
-- 设计固件中的 IMU 采样、时间戳、FIFO 读取、BLE 传输与多节点会话逻辑。
-- 开发配套服务端和 Flutter 上位机，支持设备连接、实时波形、数据质量统计以及原始帧和 CSV 保存。
-- 建立协议解析、固件逻辑、服务端和上位机的自动化验证流程。
+- Implemented IMU sampling, timestamping, FIFO reads, BLE transport, and multi-node session handling in firmware.
+- Developed a companion service and Flutter application for device connection, live traces, data-quality summaries, and raw-frame and CSV capture.
+- Added automated checks for protocol parsing, firmware behavior, and the host-side data path.
 
-## 当前进展
+## Experimental status
 
-通用固件构建与软件侧测试已通过。多节点长时间同步采集、时延、功耗、断电恢复和 OTA 的真机验收仍在进行，页面不将软件测试结果等同于整机性能结论。
+Bench experiments with one gateway and two sensor nodes exercised synchronized capture, live mobile monitoring, and recording to disk. The test workflow checks raw frames, CSV exports, and session close-out records against each other. It tracks sample retention and continuous acquisition separately so pauses and session boundaries stay visible.
+
+Further work covers longer runs, synchronization against an independent timing reference, and acceptance tests for latency, power consumption, power-loss recovery, and firmware updates.

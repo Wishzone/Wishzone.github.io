@@ -1,21 +1,28 @@
 ---
 layout: project
-title: "PWTS"
-description: "基于 FPGA SDR 的无线时间同步研究项目。"
+lang: en
+title: "PWTS · Wireless Time Synchronization"
+description: "A bidirectional FPGA SDR testbed for wireless time transfer, hardware timestamps, and clock discipline."
 project_key: pwts
+header:
+  image: research/pwts-dual-node.webp
 permalink: /portfolio/pwts/
 ---
 
-## 项目概述
+## Research question
 
-PWTS 研究高动态环境下的无线时间同步。原型基于 ZU3EG 与 AD9361 平台，围绕收发链路中的硬件时间戳、突发信号到达时间估计，以及本地时钟调整建立完整的测量闭环。
+How can two radios keep a common timebase when packet arrival, hardware delays, and oscillator drift all affect the measured timing offset? PWTS studies this question using a two-node prototype built around Zynq UltraScale+ and AD9361 software-defined radios.
 
-## 研究与实现
+## System implementation
 
-- 开发 FPGA 侧收发与时间控制模块，处理发射触发、接收事件和时间戳锁存。
-- 结合整数时钟周期与分数周期估计实现到达时间测量，并将结果用于双向无线时间同步流程。
-- 搭建双板实验与 SR620 测量工具，对纸面时间差、物理 1PPS 输出和时钟控制状态进行交叉检查。
+- Implemented FPGA transmit triggers, receive-event capture, and hardware timestamping.
+- Combined whole-clock counts with fractional-cycle arrival-time estimates and used the resulting measurements for bidirectional time transfer.
+- Built a test workflow that records timing estimates, clock-control state, and physical 1PPS output measured with an SR620 time-interval counter.
 
-## 当前进展
+## Measurement workflow
 
-原型已进入双板实验与测量阶段。不同链路条件下的稳定性、绝对时间对齐和独立复现实验仍需持续验证，因此这里不使用尚未最终确认的精度指标。
+An oscilloscope is used for signal checks during board bring-up. For timing runs, the SR620 measures the time interval between the two physical 1PPS signals at its inputs. Each run records the signal connections, trigger settings, and firmware version. Board logs and instrument samples can then be compared around a reference interruption, a clock correction, or a timing step.
+
+## Experimental status
+
+The dual-board prototype supports end-to-end timing experiments. The measurements track relative output stability under shared test conditions. Experiments across different radio links, independent replication, and traceable absolute time alignment remain part of the evaluation.

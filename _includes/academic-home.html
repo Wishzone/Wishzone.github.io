@@ -1,0 +1,78 @@
+{% assign language_key = page.lang | split: "-" | first %}
+{% assign labels = site.data.academic[language_key] %}
+{% assign root = "" %}
+{% if language_key == "zh" %}{% assign root = "/zh" %}{% endif %}
+{% assign featured = site.data.projects | where: "featured", true | first %}
+{% assign entry = featured[language_key] %}
+{% assign featured_url = root | append: "/portfolio/" | append: featured.slug | append: "/" %}
+<section class="home-hero" aria-labelledby="home-title">
+  <div class="hero-intro">
+    <p class="affiliation"><span></span>{{ labels.affiliation }} · {{ labels.location }}</p>
+    <h1 id="home-title">{{ site.author.name | escape }}</h1>
+    <p class="hero-title">{{ labels.title }}</p>
+    <p class="hero-copy">{{ labels.intro }}</p>
+    <div class="profile-links">
+      <a class="primary-button" href="#research">{{ labels.research }} <span aria-hidden="true">↓</span></a>
+      <a href="mailto:{{ site.author.email }}">{{ labels.email }} <span aria-hidden="true">↗</span></a>
+      <a href="https://github.com/{{ site.author.github }}">GitHub <span aria-hidden="true">↗</span></a>
+    </div>
+  </div>
+  <article class="featured-project">
+    <p class="featured-label">{{ labels.featured }} <span> / {{ featured.name }}</span></p>
+    {% assign cover_key = featured.photos | first %}
+    {% assign cover = site.data.research_photos[cover_key] %}
+    {% if cover %}
+      {% include academic-photo.html photo=cover language_key=language_key link=featured_url caption=false loading="eager" %}
+    {% endif %}
+    <h2>{{ entry.title }}</h2>
+    <p>{{ entry.summary }}</p>
+    <a href="{{ featured_url | relative_url }}">{{ labels.project_link }} <span aria-hidden="true">↗</span></a>
+  </article>
+</section>
+
+<section class="home-section" aria-labelledby="research">
+  <div class="section-heading"><h2 id="research">{{ labels.research }}</h2></div>
+  <div class="research-grid">
+    {% for area in labels.research_areas %}
+      <article class="research-area">
+        <h3>{{ area.title }}</h3>
+        <p>{{ area.summary }}</p>
+        <ul>
+          {% for slug in area.projects %}
+            {% assign related = site.data.projects | where: "slug", slug | first %}
+            {% assign related_url = root | append: "/portfolio/" | append: slug | append: "/" %}
+            <li><a href="{{ related_url | relative_url }}">{{ related.name }} <span aria-hidden="true">↗</span></a></li>
+          {% endfor %}
+        </ul>
+      </article>
+    {% endfor %}
+  </div>
+</section>
+
+<section class="home-section" aria-labelledby="projects">
+  <div class="section-heading">
+    <h2 id="projects">{{ labels.selected }}</h2>
+    <a href="{{ root | append: '/portfolio/' | relative_url }}">{{ labels.all_projects }} <span aria-hidden="true">↗</span></a>
+  </div>
+  {% assign projects = site.data.projects | where_exp: "project", "project.featured != true" %}
+  {% include academic-projects.html projects=projects language_key=language_key root=root heading="h3" %}
+</section>
+
+<section class="home-section" aria-labelledby="lab-photos">
+  <div class="section-heading"><h2 id="lab-photos">{{ labels.lab_photos }}</h2></div>
+  <div class="research-photo-grid">
+    {% include academic-photo.html photo=site.data.research_photos.pwts_test_bench language_key=language_key %}
+    {% include academic-photo.html photo=site.data.research_photos.compact_boards language_key=language_key %}
+  </div>
+</section>
+
+<section class="home-section contact-panel" aria-labelledby="contact">
+  <h2 id="contact">{{ labels.contact }}</h2>
+  <p>{{ labels.contact_intro }}
+    <a href="mailto:{{ site.author.email }}">{{ site.author.email }}</a>{% if language_key == "zh" %}。{% else %}.{% endif %}
+  </p>
+  <div class="contact-links">
+    {% if site.author.orcid %}<a href="{{ site.author.orcid }}">ORCID <span aria-hidden="true">↗</span></a>{% endif %}
+    {% if site.author.uri %}<a href="{{ site.author.uri }}">{{ labels.personal_site }} <span aria-hidden="true">↗</span></a>{% endif %}
+  </div>
+</section>

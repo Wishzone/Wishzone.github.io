@@ -1,21 +1,22 @@
 ---
 layout: project
-title: "YOLO"
-description: "目标检测模型训练与 RKNN 部署流程。"
+lang: en
+title: "YOLO · Object Detection for Edge Deployment"
+description: "An object detection workflow covering data validation, training, ONNX export, and RKNN conversion."
 project_key: yolo
 permalink: /portfolio/yolo/
 ---
 
-## 项目概述
+## Project question
 
-这个项目围绕目标检测模型从数据到边缘设备的转换流程展开。训练管线支持不同数据集配置，并将模型训练、检查点恢复、ONNX 导出和 RKNN 转换串联起来。
+How can an object detector move from annotated data to a reproducible build for an edge device? This project connects dataset preparation, model training, checkpoint recovery, ONNX export, and RKNN conversion.
 
-## 研究与实现
+## System implementation
 
-- 编写数据准备与审查工具，完成标注检查、训练集划分和可视化复核。
-- 组织 YOLO26 训练流程及断点续训，区分不同数据集的模型与输出。
-- 验证 GPU 小样本训练、ONNX 导出与 RKNN INT8 构建，为后续设备部署做准备。
+- Developed data preparation and review tools for annotation checks, dataset splits, and visual inspection.
+- Organized YOLO26 training and checkpoint recovery with separate configurations and artifacts for each dataset.
+- Exercised GPU training on a small dataset, ONNX export, and an RKNN INT8 build.
 
-## 当前进展
+## Experimental status
 
-训练与模型导出流程已经完成小样本验证；完整数据集训练和目标设备上的端到端效果仍需继续评估。
+Small-scale training and export have been verified. Full-dataset training and end-to-end performance on the target device are still to be evaluated.

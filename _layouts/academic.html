@@ -1,0 +1,64 @@
+---
+---
+{% assign page_language = page.lang | default: "en" %}
+{% assign language_key = page_language | split: "-" | first %}
+{% assign labels = site.data.academic[language_key] %}
+{% assign english_url = page.url %}
+{% assign language_root = "" %}
+{% if language_key == "zh" %}
+  {% assign english_url = page.url | remove_first: "/zh" %}
+  {% assign language_root = "/zh" %}
+{% endif %}
+{% assign chinese_url = english_url | prepend: "/zh" %}
+{% assign localized_home = language_root | append: "/" %}
+{% assign localized_projects = language_root | append: "/portfolio/" %}
+<!doctype html>
+<html lang="{{ page_language }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {% include seo.html %}
+  {% unless page.sitemap == false %}
+  <link rel="alternate" hreflang="en" href="{{ english_url | absolute_url }}">
+  <link rel="alternate" hreflang="zh-CN" href="{{ chinese_url | absolute_url }}">
+  <link rel="alternate" hreflang="x-default" href="{{ english_url | absolute_url }}">
+  {% endunless %}
+  <link rel="icon" type="image/svg+xml" href="{{ '/images/favicon.svg' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/css/academic.css' | relative_url }}">
+  <script defer src="{{ '/assets/js/academic-theme.js' | relative_url }}"></script>
+</head>
+<body>
+  <a class="skip-link" href="#content">{{ labels.skip }}</a>
+  <header class="site-header">
+    <div class="site-wrap header-inner">
+      <a class="wordmark" href="{{ localized_home | relative_url }}">
+        <img src="{{ '/images/' | append: site.author.avatar | relative_url }}" width="32" height="32" alt="">
+        {{ site.author.name | escape }}
+      </a>
+      <nav class="site-nav" aria-label="{{ labels.navigation }}">
+        <a href="{{ localized_home | relative_url }}#research">{{ labels.research }}</a>
+        <a href="{{ localized_projects | relative_url }}"{% if page.url == localized_projects %} aria-current="page"{% endif %}>{{ labels.projects }}</a>
+        <a href="{{ localized_home | relative_url }}#contact">{{ labels.contact }}</a>
+      </nav>
+      <div class="header-controls">
+        <nav class="language-switch" aria-label="{{ labels.language }}">
+          <a href="{{ english_url | relative_url }}" lang="en" hreflang="en"{% if language_key == "en" %} aria-current="page"{% endif %}>EN</a>
+          <a href="{{ chinese_url | relative_url }}" lang="zh-CN" hreflang="zh-CN"{% if language_key == "zh" %} aria-current="page"{% endif %}>中文</a>
+        </nav>
+        <button class="theme-toggle" type="button" aria-label="{{ labels.theme }}" aria-pressed="false" hidden>
+          <span aria-hidden="true">◐</span>
+        </button>
+      </div>
+    </div>
+  </header>
+  <main id="content" class="site-wrap" tabindex="-1">
+    {{ content }}
+  </main>
+  <footer class="site-footer">
+    <div class="site-wrap footer-inner">
+      <span>© {{ site.time | date: "%Y" }} {{ site.author.name | escape }}</span>
+      <span>{{ labels.affiliation }} · {{ labels.location }}</span>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,21 +1,26 @@
 ---
 layout: project
-title: "Hider"
-description: "基于 nRF54L15 与 IMU 的低功耗蓝牙感知设备。"
+lang: en
+title: "Hider · Low-Power Motion Sensing"
+description: "A low-power motion sensing and BLE HID device built around the nRF54L15."
 project_key: hider
 permalink: /portfolio/hider/
 ---
 
-## 项目概述
+## Project question
 
-Hider 将运动检测、蓝牙 HID 交互与设备授权整合在一块自研 PCB 上。设备采用 nRF54L15 与 LSM6DSV16X；固件根据运动状态切换 IMU 的低功耗唤醒与精细采样模式，在确认目标动作后发送预设快捷键。
+Can an inertial device stay in a low-power state and still recognize a gesture in time to trigger a Bluetooth shortcut? Hider brings motion sensing, BLE HID interaction, and device provisioning together on a custom nRF54L15 and LSM6DSV16X board.
 
-## 研究与实现
+## System implementation
 
-- 开发基于 Nordic Connect SDK / Zephyr 的板级固件，完成 IMU 驱动、运动判定、功耗状态切换与 BLE HID 服务。
-- 构建设备授权流程，连接固件、浏览器入口与 FastAPI 服务端，并整理工厂登记和维护脚本。
-- 通过硬件测试脚本与调试日志检查板级功能，为后续量产验证保留可追溯的测试流程。
+- Developed the board firmware with Nordic Connect SDK and Zephyr, including IMU control, motion detection, power-state transitions, and BLE HID.
+- Connected the device provisioning workflow to a browser interface and FastAPI service, with tools for device registration and maintenance.
+- Used hardware tests and logs to exercise board functions and support repeatable validation.
 
-## 当前进展
+## Motion-trigger workflow
 
-固件和授权服务已有可运行实现；公开量产前仍需继续完成设备级安全配置与生产流程加固。项目源码位于本地工作区，暂不提供公开仓库链接。
+A low-power IMU mode monitors for movement. The hardware interrupt wakes the firmware and starts higher-rate sampling to confirm the gesture. After a confirmed action is sent over BLE HID, the device returns to low-power monitoring. The evaluation focuses on trigger latency, false activations, and current consumption across these states.
+
+## Development status
+
+Firmware and provisioning workflows have working implementations. Device security configuration and production workflows are still being evaluated.
