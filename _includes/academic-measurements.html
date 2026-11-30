@@ -10,6 +10,7 @@
   <p>{{ words.introduction }}</p>
   <div class="contact-links">
     <a href="#pwts">PWTS <span aria-hidden="true">↓</span></a>
+    <a href="#gnss">GNSS <span aria-hidden="true">↓</span></a>
     <a href="#wtsimu">WTSIMU <span aria-hidden="true">↓</span></a>
   </div>
 </header>
@@ -39,6 +40,8 @@
   <p class="measurement-note">{{ words.phase_scope }}</p>
   <p class="measurement-download"><a href="{{ '/files/measurements/pwts-sr620-summary.csv' | relative_url }}" download>{{ words.download }} <span aria-hidden="true">↓</span></a></p>
 </section>
+
+{% include academic-gnss-measurements.html words=words root=root language_key=language_key %}
 
 <section class="home-section measurement-section" aria-labelledby="wtsimu">
   <div class="section-heading">

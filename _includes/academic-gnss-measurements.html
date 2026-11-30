@@ -1,0 +1,54 @@
+{% assign gnss = site.data.measurements.gnss %}
+{% assign terms = include.words %}
+{% assign gnss_plot = "/images/measurements/gnss-frequency-" | append: include.language_key | append: ".png" %}
+<section class="home-section measurement-section" aria-labelledby="gnss">
+  <div class="section-heading">
+    <h2 id="gnss">{{ terms.gnss_title }}</h2>
+    <a href="{{ include.root | append: '/portfolio/gnss-timing/' | relative_url }}">{{ terms.project }} <span aria-hidden="true">↗</span></a>
+  </div>
+  <p class="measurement-meta">{{ gnss.date }} · {{ terms.firmware }} {{ gnss.comparison[1].firmware }} · {{ terms.gnss_fit_span }} {{ gnss.window_s }} s</p>
+  <p>{{ terms.gnss_intro }}</p>
+  <dl class="measurement-metrics gnss-metrics">
+    <div><dt>{{ terms.gnss_fits }}</dt><dd>{{ gnss.fit_count }}</dd></div>
+    <div><dt>{{ terms.gnss_first }}</dt><dd>{{ gnss.first_residual_ppb }} <span>ppb</span></dd></div>
+    <div><dt>{{ terms.gnss_late }}</dt><dd>{{ gnss.late_min_ppb }} – {{ gnss.late_max_ppb }} <span>ppb</span></dd></div>
+  </dl>
+  <figure class="measurement-figure">
+    <a href="{{ gnss_plot | relative_url }}">
+      <img src="{{ gnss_plot | relative_url }}" width="1505" height="840" alt="{{ terms.gnss_caption | escape }}" loading="lazy" decoding="async">
+    </a>
+    <figcaption>
+      {{ terms.gnss_caption }}
+      <a href="{{ gnss_plot | relative_url }}">{{ terms.enlarge }} <span aria-hidden="true">↗</span></a>
+    </figcaption>
+  </figure>
+
+  <h3 class="measurement-subheading" id="gnss-sr620">{{ terms.gnss_comparison }}</h3>
+  <p class="measurement-note">{{ terms.gnss_windows }}</p>
+  <div class="measurement-table-wrap" role="region" aria-labelledby="gnss-sr620" tabindex="0">
+    <table class="measurement-table">
+      <thead>
+        <tr>
+          <th scope="col">{{ terms.gnss_metric }}</th>
+          <th scope="col">{{ terms.gnss_before }}</th>
+          <th scope="col">{{ terms.gnss_after }}</th>
+        </tr>
+      </thead>
+      <tbody>
+        {% assign measurement_labels = "firmware,gnss_utc_window,samples_in_window,missed,excluded,gnss_period_sd,gnss_period_pp,gnss_phase_sd,gnss_phase_pp" | split: "," %}
+        {% assign fields = "firmware,utc_range,samples,missing,excluded,period_sd_ns,period_pp_ns,phase_sd_ns,phase_pp_ns" | split: "," %}
+        {% for field in fields %}
+          {% assign label = measurement_labels[forloop.index0] %}
+          <tr>
+            <th scope="row">{{ terms[label] }}</th>
+            {% for window in gnss.comparison %}
+            <td>{{ window[field] }}</td>
+            {% endfor %}
+          </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+  <p class="measurement-note">{{ terms.gnss_result }}</p>
+  <p class="measurement-download"><a href="{{ '/files/measurements/gnss-frequency-summary.csv' | relative_url }}" download>{{ terms.download }} <span aria-hidden="true">↓</span></a></p>
+</section>

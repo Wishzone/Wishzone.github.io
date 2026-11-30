@@ -26,3 +26,5 @@ An oscilloscope is used for signal checks during board bring-up. For timing runs
 ## Experimental status
 
 The dual-board prototype supports end-to-end timing experiments. The measurements track relative output stability under shared test conditions. Experiments across different radio links, independent replication, and traceable absolute time alignment remain part of the evaluation.
+
+The same hardware also supports [GNSS-disciplined timing]({{ '/portfolio/gnss-timing/' | relative_url }}), with separate control of the radio reference and dedicated timing outputs.

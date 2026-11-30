@@ -26,9 +26,9 @@ en:
   lab_photos: Prototypes and bench work
   hardware_photos: Hardware and test setup
   research_areas:
-    - title: Wireless time synchronization
-      summary: Hardware timestamping, burst arrival-time estimation, and clock discipline over bidirectional SDR links.
-      projects: [pwts]
+    - title: Wireless and GNSS timing
+      summary: Hardware timestamps, bidirectional radio time transfer, and GNSS-disciplined references and timing outputs.
+      projects: [pwts, gnss-timing]
     - title: Networked sensing
       summary: Low-power inertial sensing, shared timelines for wireless nodes, and reliable data acquisition.
       projects: [wtsimu, hider]
@@ -64,9 +64,9 @@ zh:
   lab_photos: 实物原型与实验台架
   hardware_photos: 硬件与实验布置
   research_areas:
-    - title: 无线时间同步
-      summary: 研究双向 SDR 链路中的硬件时间戳、突发信号到达时间估计和时钟驯服。
-      projects: [pwts]
+    - title: 无线时间同步与 GNSS 授时
+      summary: 研究双向无线时间传递、硬件时间戳，以及 GNSS 驯服参考时钟和授时输出。
+      projects: [pwts, gnss-timing]
     - title: 网络化感知
       summary: 研究低功耗惯性传感、无线多节点时间对齐和可靠数据采集。
       projects: [wtsimu, hider]

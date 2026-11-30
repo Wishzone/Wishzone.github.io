@@ -13,6 +13,20 @@
     summary: 搭建双向无线实验平台，研究硬件时间戳、亚时钟周期到达时间估计与时钟驯服。
     status: 双板原型与时序测量
     tags: [FPGA, SDR, 时间传递]
+- slug: gnss-timing
+  name: GNSS Timing
+  measurement_anchor: gnss
+  photos: [pwts_assembly, pwts_test_bench]
+  en:
+    title: GNSS-disciplined timing and frequency outputs
+    summary: A GNSS timing receiver, calibrated FPGA edge capture, and separate control of the radio reference and timing outputs.
+    status: Frequency-loop and physical 1PPS bench validation
+    tags: [GNSS, FPGA TDC, Clock discipline]
+  zh:
+    title: GNSS 驯服授时与频率输出
+    summary: 结合 GNSS 定时接收机、经校准的 FPGA 边沿捕获与独立时钟控制，生成无线电参考和物理授时输出。
+    status: 频率闭环与物理 1PPS 台架验证
+    tags: [GNSS, FPGA TDC, 时钟驯服]
 - slug: wtsimu
   name: WTSIMU
   measurement_anchor: wtsimu

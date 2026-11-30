@@ -1,5 +1,5 @@
 en:
-  introduction: Instrument measurements and bench tests for the PWTS and WTSIMU prototypes. Download the summary data for each experiment below.
+  introduction: Bench measurements for wireless timing, GNSS clock discipline, and multi-node inertial sensing. Download the summary data for each experiment below.
   pwts_title: PWTS · SR620 timing measurements
   pwts_setup: Channel A was the GNSS reference 1PPS and channel B was the PWTS output 1PPS. The SR620 used its internal timebase. The pairing follows the original instrument and board event order.
   phase_caption: The upper trace shows the measured time intervals. The lower trace shows consecutive differences within the same window.
@@ -34,8 +34,27 @@ en:
     pause: Protection pause
     stop_fault: Stop fault
 
+  gnss_title: GNSS · Frequency-loop validation
+  gnss_intro: The frequency fit pairs receiver pulses and their quantization corrections. The residual is the FPGA timebase frequency difference relative to the receiver pulse sequence.
+  gnss_caption: The top panel shows every replayed frequency fit. The lower panel shows the cumulative LMK correction recorded after each fit.
+  gnss_fit_span: Fit duration
+  gnss_fits: Complete frequency fits
+  gnss_first: First residual
+  gnss_late: Residual range from fit 6 onward
+  gnss_comparison: Physical 1PPS on the SR620
+  gnss_windows: Two fixed 30-minute windows compare firmware with the frequency loop off and on. Both use the same external clock input and output phase-control settings. Window B follows a firmware restart and includes reacquisition.
+  gnss_metric: Measurement
+  gnss_before: A · Frequency loop off
+  gnss_after: B · Frequency loop on
+  gnss_utc_window: Window (UTC)
+  gnss_period_sd: Relative period error SD (ns)
+  gnss_period_pp: Relative period error peak-to-peak (ns)
+  gnss_phase_sd: Time difference SD (ns)
+  gnss_phase_pp: Time difference peak-to-peak (ns)
+  gnss_result: The period-error spread decreased while the time-difference spread increased. Each period-error value is an adjacent difference of the SR620 readings, including the immediately preceding reading for the first point.
+
 zh:
-  introduction: PWTS 和 WTSIMU 原型的仪器测量与台架试验。下方提供对应的数据汇总下载。
+  introduction: 无线授时、GNSS 时钟驯服和多节点惯性采集的实测记录。下方提供各项实验的汇总下载。
   pwts_title: PWTS · SR620 时序实测
   pwts_setup: SR620 A 路接 GNSS 参考 1PPS，B 路接 PWTS 输出 1PPS，仪器使用内置时基。仪器读数沿用原实验的板端事件顺序配对。
   phase_caption: 上图为实测时间差，下图为同一窗口内相邻读数的差值。
@@ -69,3 +88,22 @@ zh:
     continuous: 连续通过
     pause: 保护暂停
     stop_fault: 停止异常
+
+  gnss_title: GNSS · 频率闭环验证
+  gnss_intro: 测频时将输入脉冲与接收机量化改正配对。残差反映 FPGA 时基相对接收机脉冲序列的频率偏差。
+  gnss_caption: 上图保留所有复算测频点，下图记录每窗判定后 LMK 已施加的累计改正。
+  gnss_fit_span: 测频窗长
+  gnss_fits: 完整测频窗口
+  gnss_first: 首窗残差
+  gnss_late: 第 6 窗起的残差范围
+  gnss_comparison: SR620 物理 1PPS 测量
+  gnss_windows: 两段固定 30 分钟窗口分别对应频率环关闭和开启的固件。两段使用同一外部时钟输入与输出相位控制设置。B 窗位于固件重启后，包含重新收敛。
+  gnss_metric: 测量项
+  gnss_before: A · 频率环关闭
+  gnss_after: B · 频率环开启
+  gnss_utc_window: 窗口（UTC）
+  gnss_period_sd: 相对周期误差标准差（ns）
+  gnss_period_pp: 相对周期误差峰峰值（ns）
+  gnss_phase_sd: 时间差标准差（ns）
+  gnss_phase_pp: 时间差峰峰值（ns）
+  gnss_result: 周期误差的离散程度下降，时间差的离散程度上升。相对周期误差由相邻 SR620 读数相减得到，窗口首点使用上一条读数。

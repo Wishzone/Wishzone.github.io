@@ -385,3 +385,11 @@ h1, .section-heading h2, .contact-panel h2, .featured-project h2, .prose h2 {
   .measurement-table { min-width: 0; font-size: .78rem; }
   .measurement-table th, .measurement-table td { padding-inline: .32rem; }
 }
+
+.measurement-subheading { margin-top: 1.6rem; font-size: 1.25rem; }
+.gnss-metrics > div:last-child dd { font-size: clamp(1.15rem, 2.25vw, 1.85rem); }
+
+@media (max-width: 34rem) {
+  .gnss-metrics { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .gnss-metrics > div:last-child { grid-column: 1 / -1; }
+}
