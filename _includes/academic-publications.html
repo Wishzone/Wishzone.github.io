@@ -1,0 +1,18 @@
+{% assign language_key = page.lang | split: '-' | first %}
+{% assign labels = site.data.academic[language_key] %}
+{% assign root = '' %}
+{% if language_key == 'zh' %}{% assign root = '/zh' %}{% endif %}
+<header class="page-intro">
+  <h1>{{ page.title | escape }}</h1>
+  <p>{{ labels.publications_intro }}</p>
+  <div class="contact-links">
+    <a href="#patents">{{ labels.patents }} <span aria-hidden="true">↓</span></a>
+    <a href="#honors">{{ labels.honors }} <span aria-hidden="true">↓</span></a>
+  </div>
+</header>
+<section class="home-section" aria-labelledby="papers-and-talks">
+  <div class="section-heading"><h2 id="papers-and-talks" data-language-anchor>{{ labels.papers_and_talks }}</h2></div>
+  {% include academic-publication-list.html language_key=language_key root=root heading='h3' %}
+</section>
+{% include academic-patents.html language_key=language_key %}
+{% include academic-honors.html language_key=language_key %}

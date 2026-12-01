@@ -1,0 +1,21 @@
+- granted: '2025-08-05'
+  publication: CN116469198B
+  application: '202310426466.7'
+  inventors: [谢飞, 吴佳怡, 魏仕荣, 冯烁璇]
+  en:
+    title: An NFC-based IoT access control system for hotels
+    type: Chinese invention patent
+  zh:
+    title: 一种基于 NFC 技术的物联网智能型酒店门禁系统
+    type: 中国发明专利
+- granted: '2023-11-07'
+  publication: CN219978856U
+  application: '202321389898.7'
+  patent_number: ZL202321389898.7
+  inventors: [王洲行, 魏仕荣, 马航宇]
+  en:
+    title: A RISC-V-based chip and a pocket laboratory incorporating it
+    type: Chinese utility model patent
+  zh:
+    title: 一种基于 RISC-V 的芯片及包含该芯片的口袋实验室
+    type: 中国实用新型专利

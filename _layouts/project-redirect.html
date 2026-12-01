@@ -1,0 +1,27 @@
+---
+---
+{% assign destination = page.destination | relative_url %}
+{% capture label %}{% if page.implementation %}WMU · {{ page.implementation }}{% else %}{{ page.title }}{% endif %}{% endcapture %}
+<!doctype html>
+<html lang="{{ page.lang }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ label | escape }}</title>
+  <link rel="canonical" href="{{ page.destination | absolute_url | escape }}">
+  {% if page.wtsimu_destination %}
+    {% assign sensing_destination = page.wtsimu_destination | relative_url %}
+    <script>
+      location.replace(location.hash === "#wtsimu" ? {{ sensing_destination | jsonify }} : {{ destination | jsonify }});
+    </script>
+    <noscript><meta http-equiv="refresh" content="0; url={{ destination | escape }}"></noscript>
+  {% else %}
+    <meta http-equiv="refresh" content="0; url={{ destination | escape }}">
+  {% endif %}
+  <meta name="robots" content="noindex">
+</head>
+<body>
+  <a href="{{ destination | escape }}">{{ label | escape }}</a>
+  {% if sensing_destination %}<a href="{{ sensing_destination | escape }}">WMU · WTSIMU</a>{% endif %}
+</body>
+</html>

@@ -3,9 +3,21 @@
     {% assign entry = project[include.language_key] %}
     {% assign project_url = include.root | append: "/portfolio/" | append: project.slug | append: "/" %}
     <article class="project-card">
-      <p class="project-card-name">{{ project.name }}</p>
-      <{{ include.heading }}><a href="{{ project_url | relative_url }}">{{ entry.title }} <span aria-hidden="true">↗</span></a></{{ include.heading }}>
+      <div class="project-card-head">
+        <div>
+          {% if project.name %}<p class="project-card-name">{{ project.name }}</p>{% endif %}
+          <{{ include.heading }}><a href="{{ project_url | relative_url }}">{{ entry.title }} <span aria-hidden="true">↗</span></a></{{ include.heading }}>
+        </div>
+        {% if project.cover %}
+          {% assign thumbnail = site.data.research_photos[project.cover] %}
+          <img class="project-thumbnail" src="{{ '/images/research/' | append: thumbnail.file | relative_url }}"
+            alt="" width="70" height="58" loading="lazy" decoding="async">
+        {% endif %}
+      </div>
       <p>{{ entry.summary }}</p>
+      <ul class="tag-list project-card-tags">
+        {% for tag in entry.tags %}<li>{{ tag }}</li>{% endfor %}
+      </ul>
       <p class="project-card-status">{{ entry.status }}</p>
     </article>
   {% endfor %}

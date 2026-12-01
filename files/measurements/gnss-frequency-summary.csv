@@ -1,9 +1,0 @@
----
-layout: none
-sitemap: false
----
-window,date,firmware,utc_range,samples,missing,excluded,time_difference_sd_ns,time_difference_peak_to_peak_ns,relative_period_error_sd_ns,relative_period_error_peak_to_peak_ns
-{%- assign gnss = site.data.measurements.gnss %}
-{%- for window in gnss.comparison %}
-{{ window.window }},{{ gnss.date }},{{ window.firmware }},{{ window.utc_range }},{{ window.samples }},{{ window.missing }},{{ window.excluded }},{{ window.phase_sd_ns }},{{ window.phase_pp_ns }},{{ window.period_sd_ns }},{{ window.period_pp_ns }}
-{%- endfor %}

@@ -1,0 +1,18 @@
+{% assign honor_labels = site.data.academic[include.language_key] %}
+{% assign honor_heading = include.heading | default: 'h2' %}
+<section class="{% if include.compact %}home-honors{% else %}home-section{% endif %}" aria-labelledby="honors">
+  <div class="section-heading"><{{ honor_heading }} id="honors" data-language-anchor>{{ honor_labels.honors }}</{{ honor_heading }}></div>
+  <ul class="publication-list publication-list--compact">
+    {% for honor in site.data.honors %}
+      {% assign award = honor[include.language_key] %}
+      <li class="publication-entry">
+        <p class="publication-venue"><time datetime="{{ honor.year }}">{{ honor.year }}</time></p>
+        <div class="publication-copy">
+          <p class="honor-title">{{ award.title }}</p>
+          <p class="paper-description">{{ award.description }}</p>
+          <div class="contact-links"><a href="{{ honor.source | escape }}">{{ honor_labels.honor_source }} <span aria-hidden="true">↗</span></a></div>
+        </div>
+      </li>
+    {% endfor %}
+  </ul>
+</section>

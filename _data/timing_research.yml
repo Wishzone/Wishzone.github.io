@@ -1,0 +1,63 @@
+en:
+  heading: Papers and conference posters
+  poster: View poster PDF
+  figures: View experiment figures
+  scope: The figures below show the experiments reported in the 2026 conference materials. The bench validation above documents the current prototype’s GNSS timing test.
+zh:
+  heading: 论文与会议海报
+  poster: 查看海报 PDF
+  figures: 展开实验图
+  scope: 这里的图片对应 2026 年会议材料记录的实验。当前整机的 GNSS 授时实测见本项目的台架验证。
+papers:
+  - id: eftf-2026
+    project: pwts
+    venue: EFTF 2026
+    title: Sub-Nanosecond Wireless Time Synchronization via OFDM Pilot-Based Fractional Timing Estimation
+    authors: [Shirong Wei, Liangcheng Deng, Dong Zhang, Fu Zheng, Chuang Shi]
+    record: https://doi.org/10.1109/EFTF68546.2026.11791167
+    poster: eftf-2026-wei-ofdm-timing.pdf
+    preview: eftf-2026-poster.webp
+    figures: [eftf_2026_pilot_phase, eftf_2026_testbed, eftf_2026_offset_trace, eftf_2026_offset_distribution, eftf_2026_mdev]
+    bibtex: |
+      @inproceedings{wei2026ofdm,
+        author    = {Wei, Shirong and Deng, Liangcheng and Zhang, Dong and Zheng, Fu and Shi, Chuang},
+        title     = {Sub-Nanosecond Wireless Time Synchronization via OFDM Pilot-Based Fractional Timing Estimation},
+        booktitle = {2026 European Frequency and Time Forum (EFTF)},
+        pages     = {1--4},
+        year      = {2026},
+        doi       = {10.1109/EFTF68546.2026.11791167}
+      }
+    en:
+      publication: European Frequency and Time Forum · Conference paper, pp. 1–4
+      record_label: DOI 10.1109/EFTF68546.2026.11791167
+      description: The paper estimates fractional arrival time from the phase slope across OFDM pilots and refines the estimate after channel equalization. The poster reports a time-offset standard deviation of 162.8 ps for a 5,000-second indoor line-of-sight run with two ZCU102/AD9361 nodes.
+    zh:
+      publication: 欧洲频率与时间论坛 · 会议论文，第 1–4 页
+      record_label: DOI 10.1109/EFTF68546.2026.11791167
+      description: 论文利用 OFDM 导频的相位斜率估计分数采样到达时间，并在信道均衡后再次估计。海报中的室内视距实验用两台 ZCU102/AD9361 节点记录了 5,000 秒数据，时间偏差标准差为 162.8 ps。
+  - id: ifcs-2026
+    project: pwts
+    venue: IEEE IFCS 2026
+    title: Single-Round Hardware Timestamping for Mobility-Resilient Wireless Time Synchronization
+    authors: [Shirong Wei, Liangcheng Deng, Dong Zhang, Fu Zheng, Chuang Shi]
+    record: https://epapers2.org/ifcs2026/ESR/paper_details.php?paper_id=8005
+    poster: ifcs-2026-wei-hardware-timestamping.pdf
+    preview: ifcs-2026-poster.webp
+    figures: [ifcs_2026_doppler_testbed, ifcs_2026_offset_trace, ifcs_2026_offset_distribution, ifcs_2026_mdev]
+    bibtex: |
+      @inproceedings{wei2026singleround,
+        author    = {Wei, Shirong and Deng, Liangcheng and Zhang, Dong and Zheng, Fu and Shi, Chuang},
+        title     = {Single-Round Hardware Timestamping for Mobility-Resilient Wireless Time Synchronization},
+        booktitle = {2026 IEEE International Frequency Control Symposium (IFCS)},
+        year      = {2026},
+        note      = {Lecture, Paper 8005},
+        url       = {https://epapers2.org/ifcs2026/ESR/paper_details.php?paper_id=8005}
+      }
+    en:
+      publication: IEEE International Frequency Control Symposium · Lecture, paper 8005
+      record_label: Conference record
+      description: This work shortens the timing exchange to a single request and reply with FPGA timestamps. The poster describes a cabled Doppler emulation and a separate indoor line-of-sight experiment. The 1,000-second line-of-sight run had a time-offset standard deviation of 201.14 ps.
+    zh:
+      publication: IEEE 国际频率控制研讨会 · 口头报告，编号 8005
+      record_label: 会议官方记录
+      description: 这项工作把时间交换缩短为一次请求与回复，在 FPGA 中锁存时间戳。海报分别展示了有线多普勒模拟和室内视距实验。视距实验记录了 1,000 秒，时间偏差标准差为 201.14 ps。

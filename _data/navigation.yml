@@ -1,8 +1,6 @@
 main:
   - title: "首页"
     url: /
-  - title: "研究方向"
-    url: /#research
   - title: "研究项目"
     url: /portfolio/
   - title: "联系"

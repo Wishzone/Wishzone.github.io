@@ -1,0 +1,43 @@
+{% assign words = site.data.measurement_text[include.language_key] %}
+{% assign timing = site.data.measurements.pwts %}
+{% assign plot = "/images/measurements/pwts-sr620-" | append: include.language_key | append: ".png" %}
+<section class="measurement-experiment" aria-labelledby="pwts">
+  <h3 id="pwts" data-language-anchor>{{ words.pwts_title }}</h3>
+  <p class="measurement-meta">{{ words.host_receive_window }} {{ timing.date }} · {{ timing.start_utc }}–{{ timing.end_utc }} UTC · {{ words.sample_indices }} {{ timing.first_index }}–{{ timing.last_index }}</p>
+  <p>{{ words.pwts_setup }}</p>
+  <p class="measurement-note">{{ words.pwts_window }}</p>
+
+  <dl class="measurement-metrics">
+    <div><dt>{{ words.samples_in_window }}</dt><dd>{{ timing.samples }}</dd></div>
+    <div><dt>{{ words.phase_spread }}</dt><dd>{{ timing.sd_ns }} <span>ns</span></dd></div>
+    <div><dt>{{ words.phase_range }}</dt><dd>{{ timing.peak_to_peak_ns }} <span>ns</span></dd></div>
+  </dl>
+  <figure class="measurement-figure">
+    <a href="{{ plot | relative_url }}" data-image-preview data-preview-title="{{ words.pwts_title | escape }}" data-preview-caption="{{ words.phase_caption | escape }}" aria-haspopup="dialog">
+      <img src="{{ plot | relative_url }}" width="1505" height="840" alt="{{ words.phase_caption | escape }}" loading="lazy" decoding="async">
+    </a>
+    <figcaption>
+      {{ words.mean }} {{ timing.mean_ns }} ns · {{ words.index_gaps }} {{ timing.missing }} · {{ words.invalid }} {{ timing.invalid }} · {{ words.excluded }} {{ timing.excluded }} · {{ words.excursions }} {{ timing.difference_over_2ns }}
+      <a href="{{ plot | relative_url }}" data-image-preview data-preview-title="{{ words.pwts_title | escape }}" data-preview-caption="{{ words.phase_caption | escape }}" aria-haspopup="dialog">{{ words.enlarge }} <span aria-hidden="true">↗</span></a>
+    </figcaption>
+  </figure>
+  <p class="measurement-note">{{ words.phase_scope }}</p>
+  <div class="contact-links measurement-download">
+    <a href="{{ '/files/measurements/pwts-sr620-samples.csv' | relative_url }}" download>{{ words.sample_csv }} <span aria-hidden="true">↓</span></a>
+    <a href="{{ '/files/measurements/pwts-sr620-summary.csv' | relative_url }}" download>{{ words.download }} <span aria-hidden="true">↓</span></a>
+  </div>
+</section>
+<section class="measurement-experiment" aria-labelledby="wireless-common-clock">
+  <h3 id="wireless-common-clock" data-language-anchor>{{ words.shared_clock_title }}</h3>
+  <p>{{ words.shared_clock_setup }}</p>
+  {% assign shared_clock_plot = '/images/measurements/pwts-wireless-common-clock.jpg' | relative_url %}
+  <figure class="measurement-figure shared-clock-figure">
+    <a href="{{ shared_clock_plot }}" data-image-preview data-preview-title="{{ words.shared_clock_title | escape }}" data-preview-caption="{{ words.shared_clock_caption | escape }}" aria-haspopup="dialog">
+      <img src="{{ shared_clock_plot }}" width="2106" height="1280" alt="{{ words.shared_clock_alt | escape }}" loading="lazy" decoding="async">
+    </a>
+    <figcaption>
+      {{ words.shared_clock_caption }}
+      <a href="{{ shared_clock_plot }}" data-image-preview data-preview-title="{{ words.shared_clock_title | escape }}" data-preview-caption="{{ words.shared_clock_caption | escape }}" aria-haspopup="dialog">{{ words.enlarge }} <span aria-hidden="true">↗</span></a>
+    </figcaption>
+  </figure>
+</section>

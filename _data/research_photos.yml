@@ -1,66 +1,352 @@
-pwts_dual_node:
-  file: pwts-dual-node.webp
-  small: pwts-dual-node-small.webp
-  small_width: 680
-  width: 1360
-  height: 773
+pwts_v1:
+  file: pwts-v1.webp
+  width: 1150
+  height: 1022
   en:
-    title: PWTS dual-node prototype
-    alt: Two assembled PWTS nodes with timing boards, radio connectors, and coaxial leads on a work mat.
-    caption: Two FPGA SDR nodes fitted with custom timing expansion boards for bidirectional time-transfer experiments.
+    title: First PWTS prototype
+    alt: Two first-generation PWTS radio boards on a green test mat.
+    caption: Two radio nodes assembled for initial link bring-up.
   zh:
-    title: PWTS 双节点原型
-    alt: 工作垫上的两台 PWTS 节点，带有授时扩展板、射频接口和同轴引线。
-    caption: 两台 FPGA SDR 节点搭载自研授时扩展板，用于双向时间传递实验。
-
+    title: 第一版 PWTS 双节点
+    alt: 绿色工作垫上并排的两块第一版 PWTS 板卡。
+    caption: 用于初期链路联调的两个无线电节点。
+pwts_v1_protocol:
+  file: pwts-v1-protocol.webp
+  width: 1150
+  height: 835
+  en:
+    title: First-revision protocol test
+    alt: A powered first-revision board connected to probes and a USB development
+      module.
+    caption: Protocol testing on the first-revision board with access to signals and
+      debug interfaces.
+  zh:
+    title: 第一版协议测试
+    alt: 已上电的第一版板卡接有探头和 USB 开发模块。
+    caption: 在第一版板卡上通过探头和调试接口进行协议联测。
+pwts_v2:
+  file: pwts-v2-pair.webp
+  width: 950
+  height: 1465
+  en:
+    title: Second-revision nodes
+    alt: Two second-revision PWTS nodes fitted with green expansion boards.
+    caption: Second-revision units prepared for paired tests.
+  zh:
+    title: 第二版双节点
+    alt: 两台装有绿色扩展板的第二版 PWTS 节点。
+    caption: 用于双节点联调的第二版实物。
+pwts_v2_extension:
+  file: pwts-v2-extension.webp
+  width: 1200
+  height: 984
+  en:
+    title: Second-revision expansion board
+    alt: An L-shaped green PWTS expansion board held by hand.
+    caption: L-shaped timing expansion PCB with a receiver module and coaxial connectors.
+  zh:
+    title: 第二版扩展板
+    alt: 手持的 L 形绿色 PWTS 扩展板。
+    caption: L 形授时扩展板上的接收机模块和同轴接口。
+pwts_v2_system:
+  file: pwts-v2-system.webp
+  width: 1200
+  height: 1029
+  en:
+    title: Second-revision assembled node
+    alt: An assembled PWTS radio and its attached antennas on a blue mat.
+    caption: Expansion board mounted on the radio with external antennas connected.
+  zh:
+    title: 第二版整机
+    alt: 蓝色工作垫上连接了外置天线的 PWTS 整机。
+    caption: 扩展板装入无线电节点并接好外置天线。
+pwts_v3_extension:
+  file: pwts-v3-extension.webp
+  width: 1200
+  height: 1022
+  en:
+    title: Third-revision expansion board
+    alt: A partly populated green L-shaped board with a coaxial connector and clock-interface
+      labels.
+    caption: Third layout of the timing board during assembly.
+  zh:
+    title: 第三版扩展板
+    alt: 带同轴连接器和时钟接口标注的 L 形绿色板，部分器件已贴装。
+    caption: 第三版授时扩展板的装配状态。
 pwts_assembly:
   file: pwts-assembly.webp
   width: 1200
   height: 889
   en:
-    title: SDR and timing expansion board
-    alt: Close-up of a PWTS node with a green expansion board below the SDR heat sink.
-    caption: The assembled prototype brings the SDR, GNSS receiver, and clock inputs and outputs onto one node.
+    title: Fourth-revision assembled node
+    alt: Close-up of a PWTS node with a green timing expansion board below the SDR
+      heat sink.
+    caption: The compact fourth-revision timing board mounted on the SDR carrier.
   zh:
-    title: SDR 与授时扩展板
-    alt: PWTS 节点近照，SDR 散热器下方安装了绿色授时扩展板。
-    caption: 单节点集成软件无线电、GNSS 接收机以及参考时钟输入输出接口。
-
+    title: 第四版整机
+    alt: SDR 散热器下方安装绿色授时扩展板的 PWTS 节点。
+    caption: 紧凑的第四版授时扩展板安装在 SDR 载板上。
+  small: pwts-assembly-small.webp
+  small_width: 680
+pwts_v4_extension:
+  file: pwts-v4-extension.webp
+  width: 1000
+  height: 1172
+  en:
+    title: Fourth-revision expansion board
+    alt: Fourth-revision printed circuit boards, including one partially assembled
+      board.
+    caption: The narrow fourth-revision expansion PCB at fabrication and assembly
+      stages.
+  zh:
+    title: 第四版扩展板
+    alt: 第四版窄条形扩展板的裸板和部分装配实物。
+    caption: 第四版 PCB 的制板和装配状态。
 pwts_test_bench:
   file: pwts-test-bench.webp
   width: 1150
   height: 415
   en:
-    title: Timing test bench
-    alt: Two connected PWTS prototypes on a test bench with coaxial leads and measurement equipment.
-    caption: Two radio assemblies connected on the bench for timing signal checks.
+    title: PWTS timing test bench
+    alt: Two connected PWTS prototypes on a test bench with coaxial leads and measurement
+      equipment.
+    caption: Coaxial connections for checking physical clock and timing signals.
   zh:
-    title: 授时实验台架
-    alt: 两台 PWTS 原型在实验台上通过同轴线接入测量设备。
-    caption: 双节点台架接线，用于检查时钟与时序信号。
-
-pwts_board_bring_up:
-  file: pwts-board-bring-up.webp
-  width: 1150
-  height: 835
-  en:
-    title: Board bring-up
-    alt: A powered PWTS board under test, with signal probes and a USB-connected development module attached.
-    caption: Bench bring-up with access to board signals and debug interfaces.
-  zh:
-    title: 板级上电调试
-    alt: 已上电的 PWTS 板卡接有信号探头和 USB 开发模块。
-    caption: 使用探头与调试接口检查板级信号和上电状态。
-
-compact_boards:
+    title: PWTS 授时实验台架
+    alt: 两台原型连接同轴线和测量设备的实验台架。
+    caption: 通过台架接线检查实际时钟与时序信号。
+wmu_v1:
   file: compact-circuit-boards.webp
   width: 1150
   height: 731
   en:
-    title: Compact circuit boards
-    alt: Four small circular boards held in a palm, with component and coin-cell holder sides visible.
-    caption: Component-side and battery-side views of compact coin-cell prototypes.
+    title: WMU first-revision hardware
+    alt: Four small round sensor boards held in a palm, with the component and coin-cell
+      holder sides visible.
+    caption: Early round prototypes showing both sides of the shared sensor board.
   zh:
-    title: 小型电路板原型
-    alt: 手心里的四块圆形小板，可见元件面和纽扣电池座。
-    caption: 纽扣电池供电小型原型的元件面与电池面实物。
+    title: WMU 第一版硬件
+    alt: 手心里四块圆形传感器板，可见元件面和纽扣电池座。
+    caption: 早期圆形传感器板的元件面与电池面。
+wmu_v1_scale:
+  file: wmu-v1-scale.webp
+  width: 1080
+  height: 810
+  en:
+    title: Coin-sized sensor form factor
+    alt: A single round WMU first-revision sensor board held between thumb and forefinger
+      beside the test bench.
+    caption: Compact circular footprint designed for lightweight attachment and coin-cell
+      power.
+  zh:
+    title: 硬币尺寸传感节点
+    alt: 拇指与食指间捏持的单块圆形 WMU 第一版传感器板，左侧为实验台架。
+    caption: 面向轻量化贴装与纽扣电池供电的紧凑圆形尺寸。
+wmu_v2:
+  file: wmu-v2.webp
+  width: 1000
+  height: 750
+  en:
+    title: WMU second-revision hardware
+    alt: A second-revision WMU round sensor board on a blue work mat.
+    caption: Second-revision board showing the component layout.
+  zh:
+    title: WMU 第二版硬件
+    alt: 蓝色工作垫上的第二版 WMU 圆形传感器板。
+    caption: 第二版板卡的元件布局。
+wtsimu_capture:
+  file: wtsimu-capture.webp
+  width: 1100
+  height: 811
+  en:
+    title: WTSIMU host application during capture
+    alt: The WTSIMU mobile capture screen shows 100 Hz settings, three ready sources,
+      and a running sample count.
+    caption: Capture panel from the mobile test app during a three-source acquisition.
+  zh:
+    title: WTSIMU 上位机采集页面
+    alt: WTSIMU 手机采集界面显示 100 Hz 设置、三路就绪及样本计数。
+    caption: 三路采集时的手机端测试界面。
+wmu_hider_install:
+  file: wmu-v3-install.webp
+  width: 1000
+  height: 731
+  en:
+    title: Third-revision WMU used for Hider
+    alt: A round green third-revision WMU sensor at the Hider door installation.
+    caption: The third hardware revision in the Hider door installation.
+  zh:
+    title: Hider 的第三版 WMU
+    alt: Hider 门后安装场景中的绿色第三版 WMU 传感器。
+    caption: 第三版硬件用于 Hider 门后安装。
+timing_distributed_radar:
+  file: timing-distributed-radar.webp
+  width: 1100
+  height: 550
+  en:
+    title: Distributed radar
+    alt: Radar stations arranged across open terrain.
+    caption: AI illustration of a distributed radar application.
+  zh:
+    title: 分布式雷达
+    alt: 开阔地形上分布的多部雷达。
+    caption: AI 生成的应用场景示意。
+timing_isac:
+  file: timing-isac.webp
+  width: 1100
+  height: 619
+  en:
+    title: Integrated sensing and communications
+    alt: A roadside wireless transceiver illuminating a vehicle on an urban street with
+      sensing and communication beams.
+    caption: AI illustration of an integrated sensing and communications (ISAC) scenario.
+  zh:
+    title: 通感融合
+    alt: 城市道路旁的无线收发设备同时对行驶车辆进行通信与感知波束覆盖。
+    caption: AI 生成的通感融合应用场景示意。
+timing_indoor_gnss:
+  file: timing-indoor-gnss.webp
+  width: 1100
+  height: 619
+  en:
+    title: Indoor GNSS reception
+    alt: A terminal inside a concrete building, with a restricted view of the sky.
+    caption: AI illustration of a terminal with limited satellite visibility.
+  zh:
+    title: 室内卫星信号遮挡
+    alt: 混凝土建筑内视野受限的终端。
+    caption: AI 生成的卫星可见性受限场景示意。
+timing_timestamp_layers:
+  file: timing-timestamp-layers.webp
+  width: 1120
+  height: 756
+  diagram: true
+  en:
+    title: Timestamping along the receive path
+    alt: A timing request crosses software and MAC, while the antenna feeds RF samples to the PHY.
+    caption: Capturing the event in the PHY ties it to the sampled signal and avoids higher-layer scheduling
+      delays.
+  zh:
+    title: 接收路径上的时间戳位置
+    alt: 时间请求经过软件和 MAC 层，天线接收的射频信号由物理层采样。
+    caption: 在物理层锁存事件，将时间戳与实际采样信号关联，避开上层调度延迟。
+eftf_2026_pilot_phase:
+  file: eftf-2026-pilot-phase.webp
+  width: 1120
+  height: 751
+  diagram: true
+  en:
+    title: OFDM pilot-phase fractional timing estimation
+    alt: Diagram plotting pilot phase against subcarrier index, showing linear phase slope from
+      fractional delay alongside oscillatory multipath channel distortion.
+    caption: Linear phase slope across OFDM pilot subcarriers encodes fractional arrival delay,
+      while channel equalization mitigates multipath phase bias.
+  zh:
+    title: OFDM 导频相位分数时延估计
+    alt: 子载波索引与导频相位关系示意图，展示分数时延引入的线性相位斜率与多径信道畸变。
+    caption: 跨 OFDM 导频子载波的线性相位斜率对应分数采样到达时间，信道均衡用于抑制多径相位偏差。
+eftf_2026_testbed:
+  file: eftf-2026-testbed.webp
+  width: 1400
+  height: 885
+  diagram: true
+  en:
+    title: Indoor line-of-sight testbed
+    alt: A schematic with two SDR nodes, an SR620 counter, and a laptop.
+    caption: Test arrangement for the EFTF poster’s wireless timing experiment.
+  zh:
+    title: 室内视距测试布置
+    alt: 图中包括两台 SDR 节点、SR620 计数器和一台笔记本电脑。
+    caption: EFTF 海报中无线时间偏差实验的布置示意。
+ifcs_2026_doppler_testbed:
+  file: ifcs-2026-doppler-testbed.webp
+  width: 1400
+  height: 715
+  diagram: true
+  en:
+    title: Doppler emulation setup
+    alt: Two radio nodes connected to a third SDR controlled by a laptop.
+    caption: Cabled setup for the IFCS Doppler test. The offset statistics below come from a separate indoor
+      line-of-sight run.
+  zh:
+    title: 多普勒模拟测试布置
+    alt: 两台无线节点有线连接到由笔记本控制的 SDR。
+    caption: IFCS 多普勒模拟的有线布置。下方时间偏差统计来自另一次室内视距实验。
+eftf_2026_offset_trace:
+  file: eftf-2026-offset-trace.webp
+  width: 640
+  height: 480
+  diagram: true
+  en:
+    title: Time offset over time
+    alt: Time offset in picoseconds plotted against elapsed time.
+    caption: EFTF 2026 indoor line-of-sight run, 5,000 seconds at 10 Hz.
+  zh:
+    title: 时间偏差序列
+    alt: 以皮秒为单位的时间偏差随经过时间变化。
+    caption: EFTF 2026 室内视距实验，10 Hz 记录 5,000 秒。
+eftf_2026_offset_distribution:
+  file: eftf-2026-offset-distribution.webp
+  width: 640
+  height: 480
+  diagram: true
+  en:
+    title: Time-offset distribution
+    alt: Histogram of the recorded offsets in picoseconds.
+    caption: Distribution of the same time-offset observations.
+  zh:
+    title: 时间偏差分布
+    alt: 以皮秒为单位的时间偏差直方图。
+    caption: 同一组时间偏差观测的分布。
+eftf_2026_mdev:
+  file: eftf-2026-mdev.webp
+  width: 640
+  height: 480
+  diagram: true
+  en:
+    title: Modified Allan deviation
+    alt: Modified Allan deviation plotted against averaging time on logarithmic axes.
+    caption: Frequency stability as a function of averaging time.
+  zh:
+    title: 修正阿伦偏差
+    alt: 双对数坐标下，修正阿伦偏差随平均时间变化。
+    caption: 以修正阿伦偏差（MDEV）描述不同平均时间下的频率稳定性。
+ifcs_2026_offset_trace:
+  file: ifcs-2026-offset-trace.webp
+  width: 640
+  height: 480
+  diagram: true
+  en:
+    title: Time offset over time
+    alt: Time offset in picoseconds plotted against elapsed time.
+    caption: IFCS 2026 indoor line-of-sight run, 1,000 seconds at 10 Hz.
+  zh:
+    title: 时间偏差序列
+    alt: 以皮秒为单位的时间偏差随经过时间变化。
+    caption: IFCS 2026 室内视距实验，10 Hz 记录 1,000 秒。
+ifcs_2026_offset_distribution:
+  file: ifcs-2026-offset-distribution.webp
+  width: 640
+  height: 480
+  diagram: true
+  en:
+    title: Time-offset distribution
+    alt: Histogram of the recorded offsets in picoseconds.
+    caption: Distribution of the same time-offset observations.
+  zh:
+    title: 时间偏差分布
+    alt: 以皮秒为单位的时间偏差直方图。
+    caption: 同一组时间偏差观测的分布。
+ifcs_2026_mdev:
+  file: ifcs-2026-mdev.webp
+  width: 640
+  height: 480
+  diagram: true
+  en:
+    title: Modified Allan deviation
+    alt: Modified Allan deviation plotted against averaging time on logarithmic axes.
+    caption: Frequency stability as a function of averaging time.
+  zh:
+    title: 修正阿伦偏差
+    alt: 双对数坐标下，修正阿伦偏差随平均时间变化。
+    caption: 以修正阿伦偏差（MDEV）描述不同平均时间下的频率稳定性。

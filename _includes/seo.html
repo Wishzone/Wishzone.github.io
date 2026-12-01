@@ -6,17 +6,17 @@
 {% endif %}
 {% assign seo_url = seo_url | default: site.github.url %}
 
-{% if page.title and page.title != site.title %}
-  {% assign seo_title = page.title | append: " " | append: site.title_separator | append: " " | append: site.title %}
-{% endif %}
-
-{% if seo_title %}
-  {% assign seo_title = seo_title | markdownify | strip_html | strip_newlines | escape_once %}
-{% endif %}
+{% assign seo_site_title = include.site_title | default: site.title %}
+{% assign seo_page_title = include.page_title | default: page.title | default: seo_site_title %}
+{% assign seo_title = seo_page_title %}
+{% unless seo_page_title == seo_site_title %}
+  {% assign seo_title = seo_page_title | append: " " | append: site.title_separator | append: " " | append: seo_site_title %}
+{% endunless %}
+{% assign seo_title = seo_title | markdownify | strip_html | strip_newlines | escape_once %}
 
 {% assign canonical_url = page.url | replace: "/index.html", "/" | absolute_url %}
 
-<title>{{ seo_title | default: site.title }}{% if paginator %}{% unless paginator.page == 1 %} {{ site.title_separator }} {{ site.data.ui-text[site.locale].page | default: "Page" }} {{ paginator.page }}{% endunless %}{% endif %}</title>
+<title>{{ seo_title }}{% if paginator %}{% unless paginator.page == 1 %} {{ site.title_separator }} {{ site.data.ui-text[site.locale].page | default: "Page" }} {{ paginator.page }}{% endunless %}{% endif %}</title>
 
 {% assign seo_description = page.description | default: page.excerpt | default: site.description %}
 {% if seo_description %}
@@ -48,7 +48,7 @@
 
 {% if site.twitter.username %}
   <meta name="twitter:site" content="@{{ site.twitter.username | replace: "@", "" }}">
-  <meta name="twitter:title" content="{{ page.title | default: site.title | markdownify | strip_html | strip_newlines | escape_once }}">
+  <meta name="twitter:title" content="{{ seo_page_title | markdownify | strip_html | strip_newlines | escape_once }}">
   <meta name="twitter:description" content="{{ seo_description }}">
   <meta name="twitter:url" content="{{ canonical_url }}">
 
@@ -114,8 +114,8 @@
 {% assign og_locale = page.lang | default: site.locale %}
 {% if og_locale == "en" %}{% assign og_locale = "en-US" %}{% endif %}
 <meta property="og:locale" content="{{ og_locale | replace: "-", "_" }}">
-<meta property="og:site_name" content="{{ site.title }}"> 
-<meta property="og:title" content="{{ page.title | default: site.title | markdownify | strip_html | strip_newlines | escape_once }}">
+<meta property="og:site_name" content="{{ seo_site_title | escape_once }}">
+<meta property="og:title" content="{{ seo_page_title | markdownify | strip_html | strip_newlines | escape_once }}">
 {% if page.date %}
   <meta property="og:type" content="article">
 {% endif %}

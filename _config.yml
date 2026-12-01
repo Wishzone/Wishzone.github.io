@@ -9,10 +9,10 @@
 # Basic Site Settings
 locale                   : "en-US"
 site_theme               : "default" # Currently available options are "default", "air"
-title                    : "Wishzone"
+title                    : "Shirong Wei"
 title_separator          : "-"
-name                     : &name "Wishzone"
-description              : &description "Wishzone’s academic portfolio in wireless time synchronization, embedded sensing, and edge inference."
+name                     : &name "Shirong Wei"
+description              : &description "Shirong Wei’s research in wireless time and frequency transfer, FPGA radio systems, and embedded sensing."
 url                      : https://wishzone.github.io # The base hostname & protocol for your site e.g. "https://[your GitHub username].github.io",
                                                            # or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
@@ -24,7 +24,8 @@ repository               : "Wishzone/Wishzone.github.io"
 author:
   # Biographic information
   avatar           : "profile.png"
-  name             : "Wishzone"
+  name             : "Shirong Wei"
+  name_zh          : "魏仕荣"
   pronouns         : # example: "she/her"  
   bio              : "Leave some enthusiasm for the people beside you"
   location         : "China"
@@ -179,19 +180,27 @@ exclude:
   - CHANGELOG
   - Capfile
   - config
+  - CONTRIBUTING.md
   - Dockerfile
+  - docker-compose.yaml
   - Gemfile
   - Gruntfile.js
   - gulpfile.js
   - LICENSE
   - local
   - log
+  - markdown_generator
   - node_modules
   - package.json*
   - Rakefile
   - README
   - README.md
   - PROFILE_CONTENT_CHECKLIST.md
+  - scripts
+  - talkmap
+  - talkmap.py
+  - talkmap.ipynb
+  - talkmap_out.ipynb
   - tmp
   - vendor
 keep_files:

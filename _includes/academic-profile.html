@@ -1,0 +1,81 @@
+{% assign language_key = page.lang | split: '-' | first %}
+{% assign profile = site.data.profile[language_key] %}
+{% assign labels = site.data.academic[language_key] %}
+{% assign primary_name = site.author.name %}
+{% assign secondary_name = site.author.name_zh %}
+{% if language_key == 'zh' %}
+  {% assign primary_name = site.author.name_zh %}
+  {% assign secondary_name = site.author.name %}
+{% endif %}
+<header class="page-intro profile-header">
+  <div class="profile-identity">
+    <img class="profile-avatar" src="{{ '/images/' | append: site.author.avatar | relative_url }}" width="96" height="96" alt="{{ primary_name | escape }}">
+    <div class="profile-meta">
+      <p class="affiliation"><span></span>{{ labels.affiliation }} · {{ labels.degree_line }}</p>
+      <h1>{{ page.title | escape }}</h1>
+      <p class="profile-name-sub">{{ primary_name }} · {{ secondary_name }}</p>
+    </div>
+  </div>
+  <p class="profile-lead">{{ profile.introduction }}</p>
+  {% if site.author.bio %}<p class="hero-motto" lang="en">“{{ site.author.bio }}”</p>{% endif %}
+  <div class="contact-links">
+    <a href="mailto:{{ site.author.email }}">{{ site.author.email }} <span aria-hidden="true">↗</span></a>
+    <button class="action-pill" type="button" data-copy-text="{{ site.author.email }}" data-copied-label="{{ labels.email_copied }}">{{ labels.copy_email }}</button>
+    <a href="https://github.com/{{ site.author.github }}">GitHub <span aria-hidden="true">↗</span></a>
+    {% if site.author.orcid %}<a href="{{ site.author.orcid }}">ORCID <span aria-hidden="true">↗</span></a>{% endif %}
+    {% if site.author.uri %}<a href="{{ site.author.uri }}">{{ labels.personal_site }} <span aria-hidden="true">↗</span></a>{% endif %}
+  </div>
+</header>
+<section class="home-section" aria-labelledby="research">
+  <div class="section-heading"><h2 id="research" data-language-anchor>{{ profile.research }}</h2></div>
+  <ul class="interest-chips">
+    {% for interest in profile.research_interests %}
+      <li>{{ interest }}</li>
+    {% endfor %}
+  </ul>
+</section>
+<section class="home-section" aria-labelledby="education">
+  <div class="section-heading"><h2 id="education" data-language-anchor>{{ profile.education }}</h2></div>
+  <ol class="publication-list education-list">
+    {% for study in site.data.profile.education %}
+      {% assign entry = study[language_key] %}
+      <li class="publication-entry">
+        <p class="publication-venue"><time datetime="{{ study.year }}">{{ study.year }}</time>{% if language_key == 'en' %}&nbsp;{% endif %}{{ profile.entry }}</p>
+        <div class="publication-copy">
+          <h3>{{ entry.institution }}</h3>
+          <p class="education-program">{{ entry.level }} · {{ entry.program }}</p>
+          <p class="publication-type"><a href="{{ study.school_url | escape }}">{{ entry.school }}</a></p>
+          {% if entry.advisor %}
+            <p class="education-advisor">{{ profile.advisor }} · <a href="{{ study.advisor_url | escape }}">{{ entry.advisor }}</a></p>
+          {% endif %}
+        </div>
+      </li>
+    {% endfor %}
+  </ol>
+</section>
+<section class="home-section" aria-labelledby="academic-exchange">
+  <div class="section-heading"><h2 id="academic-exchange" data-language-anchor>{{ profile.programmes }}</h2></div>
+  <ul class="publication-list">
+    {% for programme in site.data.profile.programmes %}
+      {% assign detail = programme[language_key] %}
+      {% assign certificate_path = '/images/profile/' | append: programme.certificate | relative_url %}
+      <li class="publication-entry">
+        <p class="publication-venue"><time datetime="{{ programme.year }}">{{ programme.year }}</time></p>
+        <div class="publication-copy">
+          <h3 id="{{ programme.id }}" data-language-anchor>{{ detail.title }}</h3>
+          <p class="publication-type">{{ detail.schedule }}</p>
+          <p class="paper-description">{{ detail.description }}</p>
+          <details class="programme-certificate">
+            <summary>{{ profile.view_certificate }}</summary>
+            <figure class="research-photo">
+              <a href="{{ certificate_path }}" data-image-preview data-preview-title="{{ detail.title | escape }}" data-preview-caption="{{ detail.schedule | escape }}" aria-haspopup="dialog" aria-label="{{ profile.enlarge_certificate }}">
+                <img src="{{ certificate_path }}" width="{{ programme.width }}" height="{{ programme.height }}"
+                  alt="{{ detail.alt | escape }}" loading="lazy" decoding="async">
+              </a>
+            </figure>
+          </details>
+        </div>
+      </li>
+    {% endfor %}
+  </ul>
+</section>

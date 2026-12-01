@@ -1,0 +1,5 @@
+<nav class="section-nav" aria-label="{{ include.labels.page_sections }}">
+  {% for anchor in include.anchors %}
+    <a href="#{{ anchor }}">{{ include.labels.sections[anchor] }}</a>
+  {% endfor %}
+</nav>

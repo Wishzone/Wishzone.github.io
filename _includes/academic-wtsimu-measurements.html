@@ -1,0 +1,38 @@
+{% assign words = site.data.measurement_text[include.language_key] %}
+{% assign sensing = site.data.measurements.wtsimu %}
+<section class="measurement-experiment wtsimu-measurements" aria-labelledby="wtsimu-data">
+  <h4 id="wtsimu-data" data-language-anchor>{{ words.wtsimu_title }}</h4>
+  <p class="measurement-meta">{{ sensing.date }}</p>
+  <p>{{ words.wtsimu_setup }}</p>
+  <dl class="measurement-metrics">
+    <div><dt>{{ words.recorded }}</dt><dd>{{ sensing.samples }}</dd></div>
+    <div><dt>{{ words.continuous_passes }}</dt><dd>{{ sensing.continuous_passes }}/{{ sensing.session_count }}</dd></div>
+    <div><dt>{{ words.complete }}</dt><dd>{{ sensing.complete_recordings }}/{{ sensing.session_count }}</dd></div>
+  </dl>
+  <div class="measurement-table-wrap" role="region" aria-labelledby="wtsimu-data" tabindex="0">
+    <table class="measurement-table">
+      <thead>
+        <tr>
+          <th scope="col">{{ words.run }}</th>
+          <th scope="col">{{ words.requested }}</th>
+          <th scope="col">{{ words.rates }}</th>
+          <th scope="col">{{ words.samples }}</th>
+          <th scope="col">{{ words.result }}</th>
+        </tr>
+      </thead>
+      <tbody>
+        {% for run in sensing.runs %}
+        <tr>
+          <th scope="row">{{ run.run }}</th>
+          <td>{{ run.requested_hz }}</td>
+          <td>{{ run.rates_hz | join: " → " }}</td>
+          <td>{{ run.samples }}</td>
+          <td><span class="measurement-outcome measurement-outcome--{{ run.outcome }}">{{ words.outcomes[run.outcome] }}</span></td>
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+  <p class="measurement-note">{{ words.wtsimu_scope }}</p>
+  <p class="measurement-download"><a href="{{ '/files/measurements/wtsimu-bench-summary.csv' | relative_url }}" download>{{ words.download }} <span aria-hidden="true">↓</span></a></p>
+</section>

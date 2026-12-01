@@ -2,10 +2,10 @@
 layout: academic
 lang: zh-CN
 header:
-  image: research/pwts-dual-node.webp
+  image: research/pwts-assembly.webp
 permalink: /zh/
-title: "Wishzone"
-description: "Wishzone 的学术主页，展示无线时间同步、嵌入式感知与边缘推理方向的研究项目。"
+title: "魏仕荣"
+description: "魏仕荣的学术主页，汇集空天信息系统、时频传递和分布式计算方向的研究项目与成果。"
 ---
 
 {% include academic-home.html %}

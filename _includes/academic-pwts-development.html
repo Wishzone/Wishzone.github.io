@@ -1,0 +1,33 @@
+{% assign development = site.data.pwts_development %}
+{% assign words = development[language_key] %}
+<section class="home-section" aria-labelledby="development">
+  <div class="section-heading"><h2 id="development">{{ words.title }}</h2></div>
+  <ol class="development-list">
+    {% for revision in development.revisions %}
+      {% assign stage = revision[language_key] %}
+      <li class="development-step">
+        <div class="revision-rail">
+          <span class="revision-badge">v{{ forloop.index }}</span>
+          <p class="project-card-name revision-label">{{ stage.label }}</p>
+        </div>
+        <div class="development-content">
+          <h3 id="{{ revision.id }}" data-language-anchor>{{ stage.title }}</h3>
+          <p>{{ stage.description }}</p>
+          <div class="development-photos">
+            {% for photo_key in revision.photos %}
+              {% assign revision_photo = site.data.research_photos[photo_key] %}
+              {% include academic-photo.html photo=revision_photo language_key=language_key responsive_sizes="(max-width: 37rem) calc(100vw - 2rem), 29rem" %}
+            {% endfor %}
+          </div>
+        </div>
+      </li>
+    {% endfor %}
+  </ol>
+</section>
+<section class="home-section" aria-labelledby="bench">
+  <div class="section-heading"><h2 id="bench">{{ words.bench_title }}</h2></div>
+  {% include academic-pwts-measurements.html language_key=language_key %}
+  <div class="bench-photo">
+    {% include academic-photo.html photo=site.data.research_photos.pwts_test_bench language_key=language_key %}
+  </div>
+</section>

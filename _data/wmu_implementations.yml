@@ -1,0 +1,18 @@
+en:
+  title: Implementations on WMU
+  wtsimu_title: WTSIMU · Synchronized inertial data acquisition
+  wtsimu_description: A BLE gateway and multiple sensor nodes run shared firmware with separate roles. I implemented timestamped six-axis sampling and a Flutter host application that connects to the gateway, displays live data, and saves raw frames and CSV. Bench tests with one gateway and two sensor nodes compare those files with the end-of-session counts to check recording completeness.
+  wtsimu_link: View acquisition results
+  hider_title: Hider · Low-power motion detection and BLE interaction
+  hider_description: The IMU monitors motion in a low-power mode and interrupts the microcontroller when it detects movement. Zephyr firmware switches to faster sampling to confirm the action, sends a BLE HID shortcut, and returns the sensor to low-power monitoring. I tested the workflow with the sensor mounted behind a door.
+  video_title: Hider installation demo
+  video_link: Open MP4
+zh:
+  title: 基于 WMU 的两个实现
+  wtsimu_title: WTSIMU · 多节点同步惯性数据采集
+  wtsimu_description: BLE 网关和多个传感节点共用一套固件，启动后承担各自的角色。我实现了带时间戳的六轴采样，并编写 Flutter 上位机连接网关、查看实时数据、保存原始帧和导出 CSV。用一台网关和两个传感节点做台架试验时，我把导出文件和会话结束计数逐项核对，检查数据是否完整。
+  wtsimu_link: 查看采集结果
+  hider_title: Hider · 低功耗动作检测与蓝牙交互
+  hider_description: IMU 在低功耗模式下监听运动，检测到动作后通过中断唤醒微控制器。Zephyr 固件提高采样率来确认动作，发送 BLE HID 快捷键后恢复低功耗监听。我把传感器安装在门后，测试了这套流程。
+  video_title: Hider 安装场景演示
+  video_link: 打开 MP4 原视频

@@ -1,0 +1,47 @@
+en:
+  title: Hardware development
+  bench_title: Bench verification
+zh:
+  title: 硬件开发历程
+  bench_title: 台架验证
+revisions:
+  - id: pwts-v1
+    photos: [pwts_v1, pwts_v1_protocol]
+    en:
+      label: Revision 1
+      title: Establish the two-way timing exchange
+      description: I used two SDR prototypes to bring up the request-and-reply sequence. Probing the boards made it possible to compare FPGA transmit and receive events with the protocol sequence.
+    zh:
+      label: 第一版
+      title: 跑通双节点的时间交换
+      description: 我用两台 SDR 原型联调请求和回复，通过板上探头观察 FPGA 收发事件，逐项核对事件与协议交互顺序。
+  - id: pwts-v2
+    photos: [pwts_v2_extension, pwts_v2_system, pwts_v2]
+    en:
+      label: Revision 2
+      title: Bring the reference onto the radio platform
+      description: I installed the L-shaped timing board with its receiver and coaxial interfaces on the SDR carrier. The assembled units could be wired to external antennas and timing references for paired tests.
+    zh:
+      label: 第二版
+      title: 把时频参考接入无线电节点
+      description: 我将带接收机和同轴接口的 L 形授时板装到 SDR 载板，把外置天线和时频参考接入整机，开展双节点联调。
+  - id: pwts-v3
+    photos: [pwts_v3_extension]
+    en:
+      label: Revision 3
+      title: Revise the reference and clock connections
+      description: I revised the placement of components and timing interfaces. The partially populated board shows how the coaxial connector and clock connections were arranged before integration.
+    zh:
+      label: 第三版
+      title: 调整参考输入与时钟接口布局
+      description: 我重新布置了授时板上的器件和接口。装配图可以看到这一版的同轴连接器与时钟接口位置。
+  - id: pwts-v4
+    photos: [pwts_assembly, pwts_v4_extension]
+    en:
+      label: Revision 4
+      title: Use the same compact node for both roles
+      description: I integrated a narrower timing board on the SDR carrier. The resulting node supports the station and terminal roles, with physical timing connections for bench measurements alongside the radio link.
+    zh:
+      label: 第四版
+      title: 将主从站收敛到同一款紧凑整机
+      description: 我将更窄的授时板集成到 SDR 载板上。整机可配置为主站或终端，保留无线链路和物理授时接口，便于用同一套硬件开展测量。

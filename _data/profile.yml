@@ -1,0 +1,72 @@
+en:
+  introduction: I am a master’s student at Beihang University. I build FPGA-based radio prototypes for wireless time transfer and study how distributed systems coordinate sensing and inference.
+  research: Research interests
+  research_interests:
+    - Aerospace information systems
+    - Time and frequency transfer
+    - Distributed edge models
+    - Distributed systems
+  education: Education
+  programmes: Academic exchange
+  view_certificate: View certificate
+  enlarge_certificate: Preview certificate image
+  entry: entry
+  advisor: Advisor
+zh:
+  introduction: 我目前在北京航空航天大学攻读硕士学位，主要搭建基于 FPGA 的无线时频传递原型，也关注分布式系统中的传感协同与模型推理。
+  research: 研究方向
+  research_interests:
+    - 空天信息系统
+    - 时频传递
+    - 分布式边缘模型
+    - 分布式系统
+  education: 教育经历
+  programmes: 学术交流
+  view_certificate: 展开参加证明
+  enlarge_certificate: 预览证明大图
+  entry: 级
+  advisor: 导师
+education:
+  - year: 2025
+    school_url: https://ev.buaa.edu.cn/Schools___Colleges/School_of_Electronic_and_Information_Engineering.htm
+    advisor_url: https://rcssteap.buaa.edu.cn/kjkjjyev/info/1033/1590.htm
+    en:
+      institution: Beihang University
+      school: School of Electronic and Information Engineering
+      level: Master’s program
+      program: Information and Communication Engineering
+      advisor: Professor Chuang Shi
+    zh:
+      institution: 北京航空航天大学
+      school: 电子信息工程学院
+      level: 硕士
+      program: 信息与通信工程
+      advisor: 施闯教授
+  - year: 2021
+    school_url: https://en.xidian.edu.cn/info/1003/2031.htm
+    en:
+      institution: Xidian University
+      school: School of Telecommunications Engineering
+      level: Undergraduate studies
+      program: Telecommunications Engineering
+    zh:
+      institution: 西安电子科技大学
+      school: 通信工程学院
+      level: 本科
+      program: 通信工程
+programmes:
+  - id: hku-summer-programme
+    year: 2026
+    certificate: hku-summer-programme-2026.webp
+    width: 1100
+    height: 1569
+    en:
+      title: The University of Hong Kong Summer Programme
+      schedule: 5–11 July 2026 · 27 contact hours
+      description: I completed the programme for students from Beihang University’s School of Electronic and Information Engineering and received a Certificate of Attendance from HKU.
+      alt: HKU Certificate of Attendance for Shirong Wei, with the programme dates and 27 contact hours.
+    zh:
+      title: 香港大学暑期项目
+      schedule: 2026 年 7 月 5–11 日 · 27 小时
+      description: 我完成了面向北京航空航天大学电子信息工程学院学生的暑期项目，并获香港大学出具的参加证明。
+      alt: 香港大学为魏仕荣出具的暑期项目参加证明，载明项目日期和 27 小时授课时间。

@@ -1,0 +1,26 @@
+{% assign feature = include.project %}
+{% assign feature_entry = feature[include.language_key] %}
+{% assign feature_path = include.root | append: '/portfolio/' | append: feature.slug | append: '/' %}
+{% assign feature_labels = site.data.academic[include.language_key] %}
+<article class="featured-project{% if include.wide %} featured-project--wide{% endif %}">
+  {% assign cover = site.data.research_photos[feature.cover] %}
+  {% if cover %}
+    {% include academic-photo.html photo=cover language_key=include.language_key link=feature_path caption=false loading="eager" %}
+  {% endif %}
+  <div class="featured-project-copy">
+    <p class="featured-label">{{ feature_labels.featured }}</p>
+    <h2><a href="{{ feature_path | relative_url }}">{{ feature_entry.title }}</a></h2>
+    <p>{{ feature_entry.summary }}</p>
+    {% if feature_entry.tags %}
+    <ul class="tag-list tag-list--feature">
+      {% for tag in feature_entry.tags %}<li>{{ tag }}</li>{% endfor %}
+    </ul>
+    {% endif %}
+    <div class="contact-links">
+      <a href="{{ feature_path | relative_url }}">{{ feature_labels.project_link }} <span aria-hidden="true">↗</span></a>
+      {% if feature.research_outputs %}
+        <a href="{{ feature_path | relative_url }}#research-outputs">{{ feature_labels.view_research_outputs }} <span aria-hidden="true">↗</span></a>
+      {% endif %}
+    </div>
+  </div>
+</article>

@@ -1,24 +1,8 @@
 ---
-layout: project
+layout: project-redirect
 lang: zh-CN
-title: "WTSIMU"
-description: "多节点无线六轴 IMU 采集系统。"
-project_key: wtsimu
 permalink: /zh/portfolio/wtsimu/
+destination: "/zh/portfolio/wmu/#wtsimu"
+implementation: WTSIMU
+sitemap: false
 ---
-
-## 项目概述
-
-WTSIMU 面向多节点惯性数据采集。系统使用 nRF54L15 与 LSM6DSV16X，采用统一固件管理节点与网关角色；设计目标是一台网关连接最多 7 台采集节点，并在共享时间轴上组织六轴数据。
-
-## 研究与实现
-
-- 设计固件中的 IMU 采样、时间戳、FIFO 读取、BLE 传输与多节点会话逻辑。
-- 开发配套服务端和 Flutter 上位机，支持设备连接、实时波形、数据质量统计以及原始帧和 CSV 保存。
-- 建立协议解析、固件逻辑、服务端和上位机的自动化验证流程。
-
-## 当前进展
-
-已用一台网关和两个采集节点开展台架实验，检查同步采集、手机端在线监看与数据保存。测试时对照原始帧、CSV 和会话结束记录，分别核对已采样本是否完整交付、采集是否连续，并保留暂停和会话边界。
-
-后续继续验证长时间采集、基于独立时基的同步精度，以及时延、功耗、断电恢复和固件升级。

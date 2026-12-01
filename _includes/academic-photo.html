@@ -2,11 +2,11 @@
 {% assign photo_text = photo[include.language_key] %}
 {% assign full_path = "/images/research/" | append: photo.file %}
 {% assign photo_link = include.link | default: full_path %}
-<figure class="research-photo{% if include.caption == false %} research-photo--cover{% endif %}">
-  <a href="{{ photo_link | relative_url }}">
+<figure class="research-photo{% if include.caption == false %} research-photo--cover{% endif %}{% if photo.diagram %} research-photo--diagram{% endif %}">
+  <a href="{{ photo_link | relative_url }}"{% unless include.link %} data-image-preview data-preview-title="{{ photo_text.title | escape }}" data-preview-caption="{{ photo_text.caption | escape }}" aria-haspopup="dialog"{% endunless %}>
     <img src="{{ full_path | relative_url }}"
       {% if photo.small %}srcset="{{ '/images/research/' | append: photo.small | relative_url }} {{ photo.small_width }}w, {{ full_path | relative_url }} {{ photo.width }}w"
-      sizes="(max-width: 48rem) calc(100vw - 4.5rem), 34rem"{% endif %}
+      sizes="{{ include.responsive_sizes | default: '(max-width: 48rem) calc(100vw - 4.5rem), 34rem' }}"{% endif %}
       width="{{ photo.width }}" height="{{ photo.height }}"
       alt="{{ photo_text.alt | escape }}" loading="{{ include.loading | default: 'lazy' }}" decoding="async">
   </a>

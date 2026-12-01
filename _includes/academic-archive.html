@@ -2,8 +2,16 @@
 {% assign labels = site.data.academic[language_key] %}
 {% assign root = "" %}
 {% if language_key == "zh" %}{% assign root = "/zh" %}{% endif %}
+{% assign featured = site.data.projects | where: 'featured', true | first %}
+{% assign other_projects = site.data.projects | where_exp: 'project', 'project.featured != true' %}
 <header class="page-intro">
   <h1>{{ page.title }}</h1>
   <p>{{ labels.archive_intro }}</p>
 </header>
-{% include academic-projects.html projects=site.data.projects language_key=language_key root=root heading="h2" %}
+<div class="home-section">
+  {% include academic-featured.html project=featured language_key=language_key root=root wide=true %}
+</div>
+<section class="home-section" aria-labelledby="other-projects">
+  <div class="section-heading"><h2 id="other-projects" data-language-anchor>{{ labels.selected }}</h2></div>
+  {% include academic-projects.html projects=other_projects language_key=language_key root=root heading="h3" %}
+</section>

@@ -1,75 +1,151 @@
 en:
-  research: Research
-  projects: Projects
-  measurements: Test data
-  view_measurements: View test data
+  about: About me
+  projects: Research projects
+  publications: "Publications & Honors"
+  publications_intro: Conference papers and talks on wireless time transfer, granted patents, and awards in electronic design.
+  papers_and_talks: Papers and talks
+  patents: Patents
+  patent_granted: Granted
+  patent_applicant: Applicant
+  patent_inventors: Inventors
+  patent_number: Patent No.
+  patent_application: Application No.
+  patent_record: Grant publication
+  xidian: Xidian University
+  all_publications: View all publications and honors
+  project_evidence: Project and experiment figures
+  honors: Honors
+  honor_source: Xidian University announcement
+  view_research_outputs: Papers and posters
   contact: Contact
   language: Language
   navigation: Main navigation
+  page_sections: On this page
   skip: Skip to content
   theme: Dark mode
+  image_preview: Image preview
+  close_preview: Close
+  prev_image: Previous image
+  next_image: Next image
+  open_original_image: Open original in a new tab
+  back_to_top: Back to top
+  copy_email: Copy email
+  email_copied: Email copied
+  copy_bibtex: Copy BibTeX
+  bibtex_copied: BibTeX copied
   affiliation: Beihang University
+  degree_line: M.S. student · Information and Communication Engineering
   location: China
-  title: Wireless timing and embedded sensing
-  intro: I work on wireless time synchronization, networked sensors, and edge inference. I build prototypes across FPGA logic, embedded firmware, and host software, then use hardware measurements to test their behavior.
+  title: Aerospace information systems and time transfer
+  intro: I build and measure FPGA-based radio systems that extend a shared time and frequency reference to nodes with limited GNSS reception. I also study how distributed nodes coordinate sensing and how edge devices and servers share model inference.
+  highlights_label: Key research highlights
+  highlights:
+    - value: "99.1 ps"
+      label: Station 1PPS bench SD (SR620)
+      href: /portfolio/pwts/#pwts
+    - value: "162.8 ps"
+      label: Wireless sync SD (EFTF 2026)
+      href: /portfolio/pwts/#eftf-2026
+    - value: "2 papers"
+      label: EFTF & IEEE IFCS 2026 (1st author)
+      href: /publications/
+    - value: "2 patents"
+      label: Granted CN patents · TI Cup Grand Prize
+      href: /publications/#patents
   email: Email
   personal_site: Personal website
-  selected: Selected projects
+  selected: Other projects
   all_projects: All projects
   featured: Featured research
   project_link: Project details
-  archive_intro: Systems and experiments in wireless timing, networked sensing, and edge computing.
+  archive_intro: System prototypes, implementation details, and experiment results.
   back: All projects
   study: Project status
   methods: Tools and methods
   contact_intro: For research discussions or collaboration, email me at
   lab_photos: Prototypes and bench work
   hardware_photos: Hardware and test setup
-  research_areas:
-    - title: Wireless and GNSS timing
-      summary: Hardware timestamps, bidirectional radio time transfer, and GNSS-disciplined references and timing outputs.
-      projects: [pwts, gnss-timing]
-    - title: Networked sensing
-      summary: Low-power inertial sensing, shared timelines for wireless nodes, and reliable data acquisition.
-      projects: [wtsimu, hider]
-    - title: Edge intelligence
-      summary: Model deployment on edge devices and speculative decoding across client and server.
-      projects: [mssp, yolo]
+  sections:
+    signal-path: Signal path
+    development: Hardware revisions
+    bench: Bench validation
+    research-outputs: Papers and posters
+    hardware-photos: Hardware
+    wtsimu: WTSIMU
+    hider: Hider
 
 zh:
-  research: 研究方向
+  about: 关于我
   projects: 研究项目
-  measurements: 测试数据
-  view_measurements: 查看测试数据
+  publications: 论文与荣誉
+  publications_intro: 汇集无线时间传递方向的会议论文与报告、已授权专利，以及电子设计竞赛荣誉。
+  papers_and_talks: 论文与报告
+  patents: 专利
+  patent_granted: 授权日
+  patent_applicant: 申请人
+  patent_inventors: 发明人
+  patent_number: 专利号
+  patent_application: 申请号
+  patent_record: 授权公告
+  xidian: 西安电子科技大学
+  all_publications: 查看全部论文与荣誉
+  project_evidence: 项目与实验图
+  honors: 荣誉
+  honor_source: 西安电子科技大学报道
+  view_research_outputs: 论文与海报
   contact: 联系
   language: 语言
   navigation: 主导航
+  page_sections: 本页目录
   skip: 跳到正文
   theme: 深色模式
+  image_preview: 图片预览
+  close_preview: 关闭
+  prev_image: 上一张
+  next_image: 下一张
+  open_original_image: 在新标签页打开原图
+  back_to_top: 返回顶部
+  copy_email: 复制邮箱
+  email_copied: 已复制邮箱
+  copy_bibtex: 复制 BibTeX
+  bibtex_copied: 已复制 BibTeX
   affiliation: 北京航空航天大学
+  degree_line: 信息与通信工程 · 硕士研究生
   location: 中国
-  title: 无线授时与嵌入式感知
-  intro: 我关注无线时间同步、网络化传感和边缘推理。从 FPGA 逻辑、嵌入式固件到上位机软件，我搭建原型系统，并通过硬件实测检验系统行为。
+  title: 空天信息系统与时频传递
+  intro: 我搭建并测量基于 FPGA 的无线电系统，研究如何将统一的时频基准延伸到 GNSS 信号受限的节点。我也关注分布式节点的传感协同，以及边缘设备与服务器之间的模型推理分工。
+  highlights_label: 研究指标与成果概览
+  highlights:
+    - value: "99.1 ps"
+      label: 主站 1PPS 台架标准差（SR620）
+      href: /zh/portfolio/pwts/#pwts
+    - value: "162.8 ps"
+      label: 无线时间同步标准差（EFTF 2026）
+      href: /zh/portfolio/pwts/#eftf-2026
+    - value: "2 篇论文"
+      label: EFTF 与 IEEE IFCS 2026（第一作者）
+      href: /zh/publications/
+    - value: "2 项专利"
+      label: 已授权中国专利 · TI 杯全国最高奖
+      href: /zh/publications/#patents
   email: 电子邮件
   personal_site: 个人网站
-  selected: 代表项目
+  selected: 其他项目
   all_projects: 全部项目
   featured: 重点研究
   project_link: 项目详情
-  archive_intro: 无线授时、网络化传感与边缘计算方向的系统原型和实验。
+  archive_intro: 系统原型、实现过程与实验结果。
   back: 全部项目
   study: 当前进展
   methods: 工具与方法
   contact_intro: 学术交流或项目合作，欢迎发送邮件至
   lab_photos: 实物原型与实验台架
   hardware_photos: 硬件与实验布置
-  research_areas:
-    - title: 无线时间同步与 GNSS 授时
-      summary: 研究双向无线时间传递、硬件时间戳，以及 GNSS 驯服参考时钟和授时输出。
-      projects: [pwts, gnss-timing]
-    - title: 网络化感知
-      summary: 研究低功耗惯性传感、无线多节点时间对齐和可靠数据采集。
-      projects: [wtsimu, hider]
-    - title: 边缘智能
-      summary: 探索边缘设备的模型部署和端云协同推测解码。
-      projects: [mssp, yolo]
+  sections:
+    signal-path: 时频传递链路
+    development: 硬件迭代
+    bench: 台架验证
+    research-outputs: 论文与海报
+    hardware-photos: 硬件实物
+    wtsimu: WTSIMU
+    hider: Hider

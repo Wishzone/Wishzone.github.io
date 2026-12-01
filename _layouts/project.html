@@ -8,37 +8,61 @@ layout: academic
 {% assign projects_path = "/portfolio/" %}
 {% if language_key == "zh" %}{% assign projects_path = "/zh/portfolio/" %}{% endif %}
 <article class="project-detail">
-  <header class="page-intro">
+  <header class="page-intro{% if project.development %} timing-intro{% endif %}">
     <a class="back-link" href="{{ projects_path | relative_url }}"><span aria-hidden="true">←</span> {{ labels.back }}</a>
-    <p class="project-card-name">{{ project.name }}</p>
+    {% if project.name %}<p class="project-card-name">{{ project.name }}</p>{% endif %}
     <h1>{{ entry.title }}</h1>
     <p>{{ entry.summary }}</p>
-    {% if project.measurement_anchor %}
-    {% assign measurements_path = "/measurements/" %}
-    {% if language_key == "zh" %}{% assign measurements_path = "/zh/measurements/" %}{% endif %}
+    {% unless project.sections %}
+    {% if project.measurement_anchor or project.research_outputs %}
     <div class="contact-links">
-      <a href="{{ measurements_path | relative_url }}#{{ project.measurement_anchor }}">{{ labels.view_measurements }} <span aria-hidden="true">↗</span></a>
+      {% if project.measurement_anchor %}
+        <a href="#{{ project.measurement_anchor }}">{{ entry.measurement_label }} <span aria-hidden="true">↓</span></a>
+      {% endif %}
+      {% if project.research_outputs %}
+        <a href="#research-outputs">{{ labels.view_research_outputs }} <span aria-hidden="true">↓</span></a>
+      {% endif %}
     </div>
     {% endif %}
+    {% endunless %}
   </header>
+  {% if project.sections %}
+    {% include academic-section-nav.html anchors=project.sections labels=labels %}
+  {% endif %}
   <div class="detail-grid">
     <div class="prose">
       {{ content }}
     </div>
     <dl class="project-facts">
       <div><dt>{{ labels.study }}</dt><dd>{{ entry.status }}</dd></div>
-      <div><dt>{{ labels.methods }}</dt><dd>{{ entry.tags | join: " · " }}</dd></div>
+      <div>
+        <dt>{{ labels.methods }}</dt>
+        <dd>
+          <ul class="tag-list">
+            {% for tag in entry.tags %}<li>{{ tag }}</li>{% endfor %}
+          </ul>
+        </dd>
+      </div>
     </dl>
   </div>
+  {% if project.development %}
+    {% include academic-pwts-development.html %}
+  {% endif %}
+  {% if project.research_outputs %}
+    {% include academic-timing-research.html %}
+  {% endif %}
   {% if project.photos %}
   <section class="home-section" aria-labelledby="hardware-photos">
     <div class="section-heading"><h2 id="hardware-photos">{{ labels.hardware_photos }}</h2></div>
-    <div class="research-photo-grid">
+    <div class="research-photo-grid{% if project.implementations %} project-hardware{% endif %}">
       {% for photo_key in project.photos %}
         {% assign project_photo = site.data.research_photos[photo_key] %}
         {% include academic-photo.html photo=project_photo language_key=language_key %}
       {% endfor %}
     </div>
   </section>
+  {% endif %}
+  {% if project.implementations %}
+    {% include academic-wmu-implementations.html %}
   {% endif %}
 </article>
