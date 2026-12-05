@@ -1,12 +1,12 @@
-{% assign words = site.data.wmu_implementations[language_key] %}
+{% assign implementation_text = site.data.wmu_implementations[language_key] %}
 {% assign demo_url = '/files/demos/hider-demo.mp4' | relative_url %}
 <section class="home-section" aria-labelledby="implementations">
-  <div class="section-heading"><h2 id="implementations">{{ words.title }}</h2></div>
+  <div class="section-heading"><h2 id="implementations">{{ implementation_text.title }}</h2></div>
   <article class="implementation" aria-labelledby="wtsimu">
     <div class="implementation-copy">
-      <h3 id="wtsimu">{{ words.wtsimu_title }}</h3>
-      <p>{{ words.wtsimu_description }}</p>
-      <p><a href="#wtsimu-data">{{ words.wtsimu_link }} <span aria-hidden="true">↓</span></a></p>
+      <h3 id="wtsimu">{{ implementation_text.wtsimu_title }}</h3>
+      <p>{{ implementation_text.wtsimu_description }}</p>
+      <p><a href="#wtsimu-data">{{ implementation_text.wtsimu_link }} <span aria-hidden="true">↓</span></a></p>
     </div>
     <div class="implementation-media">
       {% include academic-photo.html photo=site.data.research_photos.wtsimu_capture language_key=language_key %}
@@ -15,16 +15,16 @@
   </article>
   <article class="implementation" aria-labelledby="hider">
     <div class="implementation-copy">
-      <h3 id="hider">{{ words.hider_title }}</h3>
-      <p>{{ words.hider_description }}</p>
+      <h3 id="hider">{{ implementation_text.hider_title }}</h3>
+      <p>{{ implementation_text.hider_description }}</p>
     </div>
     <div class="implementation-media">
       <figure class="research-photo project-video">
         <video controls playsinline preload="metadata" width="472" height="480"
-          aria-label="{{ words.video_title | escape }}" poster="{{ '/images/research/hider-demo-poster.webp' | relative_url }}">
+          aria-label="{{ implementation_text.video_title | escape }}" poster="{{ '/images/research/hider-demo-poster.webp' | relative_url }}">
           <source src="{{ demo_url }}" type="video/mp4">
         </video>
-        <figcaption><strong>{{ words.video_title }}</strong><a href="{{ demo_url }}">{{ words.video_link }}</a></figcaption>
+        <figcaption><strong>{{ implementation_text.video_title }}</strong><a href="{{ demo_url }}">{{ implementation_text.video_link }}</a></figcaption>
       </figure>
       {% include academic-photo.html photo=site.data.research_photos.wmu_hider_install language_key=language_key %}
     </div>

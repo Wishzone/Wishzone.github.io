@@ -186,6 +186,9 @@ exclude:
   - Gemfile
   - Gruntfile.js
   - gulpfile.js
+  - images/research/timing-distributed-radar.webp
+  - images/research/timing-isac.webp
+  - images/research/timing-indoor-gnss.webp
   - LICENSE
   - local
   - log

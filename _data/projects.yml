@@ -6,15 +6,15 @@
   research_outputs: true
   sections: [signal-path, development, bench, research-outputs]
   en:
-    title: Sub-Nanosecond System for Continuous Wireless Time and Frequency Traceability
+    title: Wireless time transfer with a satellite reference
     measurement_label: 1PPS bench results
-    summary: A shared FPGA SDR platform that brings a GNSS reference into the digital timebase, transfers timing wirelessly, and regenerates timing signals at indoor or mobile terminals.
+    summary: I built a pair of software-defined radios to transfer time from an outdoor reference station to an indoor receiver. Both use the same FPGA platform and timing expansion board.
     status: Fourth-revision prototype with SR620 bench measurements
     tags: [GNSS, FPGA TDC, SDR, Two-way time transfer]
   zh:
-    title: 亚纳秒无线连续时频溯源系统
+    title: 基于卫星参考的无线时间传递
     measurement_label: 查看 1PPS 实测
-    summary: 在同一套 FPGA SDR 硬件上接入 GNSS 时频基准，经双向无线链路向室内或移动终端传递时间，并在终端再生物理授时信号。
+    summary: 我搭建了一对软件无线电样机，让室内接收端通过无线链路获取室外参考站的时间。两端使用相同的 FPGA 平台和授时扩展板。
     status: 第四版样机，已开展 SR620 台架实测
     tags: [GNSS, FPGA TDC, SDR, 双向时间传递]
 - slug: wmu

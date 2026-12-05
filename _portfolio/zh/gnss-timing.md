@@ -1,7 +1,7 @@
 ---
 layout: project-redirect
 lang: zh-CN
-title: "亚纳秒无线连续时频溯源系统"
+title: "基于卫星参考的无线时间传递"
 permalink: /zh/portfolio/gnss-timing/
 destination: /zh/portfolio/pwts/
 sitemap: false

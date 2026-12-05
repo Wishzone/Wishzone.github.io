@@ -13,12 +13,12 @@
           {% else %}{{ paper.title }}{% endif %}
         </{{ heading }}>
         <p class="publication-type">{{ citation.publication }}</p>
+        <p class="paper-byline" lang="en">
+          {% for author in paper.authors %}
+            {% if author == site.author.name %}<strong>{{ author }}</strong>{% else %}{{ author }}{% endif %}{% unless forloop.last %}, {% endunless %}
+          {% endfor %}
+        </p>
         {% unless include.compact %}
-          <p class="paper-byline">
-            {% for author in paper.authors %}
-              {% if author == site.author.name %}<strong>{{ author }}</strong>{% else %}{{ author }}{% endif %}{% unless forloop.last %}, {% endunless %}
-            {% endfor %}
-          </p>
           <p class="paper-description">{{ citation.description }}</p>
           <div class="contact-links">
             <a href="{{ paper.record | escape }}">{{ citation.record_label }} <span aria-hidden="true">↗</span></a>

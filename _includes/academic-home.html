@@ -8,32 +8,34 @@
 {% assign projects_url = root | append: '/portfolio/' %}
 {% assign display_name = site.author.name %}
 {% if language_key == 'zh' %}{% assign display_name = site.author.name_zh %}{% endif %}
-{% assign about_url = root | append: '/about/' %}
 <section class="home-hero" aria-labelledby="home-title">
   <div class="hero-intro">
-    <p class="affiliation"><span></span>{{ labels.affiliation }} · {{ labels.degree_line }}</p>
     <h1 id="home-title">{{ display_name | escape }}</h1>
+    <p class="hero-affiliation">{{ labels.degree_line }} · {{ labels.affiliation }}</p>
     <p class="hero-title">{{ labels.title }}</p>
     <p class="hero-copy">{{ labels.intro }}</p>
-    {% if site.author.bio %}<p class="hero-motto" lang="en">“{{ site.author.bio }}”</p>{% endif %}
+    <p class="hero-interest">{{ labels.phd_interest }}</p>
     <div class="profile-links">
-      <a class="primary-button" href="{{ publications_url | relative_url }}">{{ labels.publications | escape }} <span aria-hidden="true">↗</span></a>
-      <a class="secondary-button" href="{{ projects_url | relative_url }}">{{ labels.projects }} <span aria-hidden="true">↗</span></a>
-      <a href="mailto:{{ site.author.email }}">{{ labels.email }} <span aria-hidden="true">↗</span></a>
+      <a class="primary-button" href="{{ publications_url | relative_url }}">{{ labels.publications | escape }} <span aria-hidden="true">→</span></a>
+      <a href="mailto:{{ site.author.email }}">{{ site.author.email }}</a>
     </div>
   </div>
   {% include academic-featured.html project=featured language_key=language_key root=root %}
 </section>
 
 {% if labels.highlights %}
-<nav class="highlights-strip home-section" aria-label="{{ labels.highlights_label }}">
-  {% for metric in labels.highlights %}
-    <a class="highlight-card" href="{{ metric.href | relative_url }}">
-      <strong class="highlight-value">{{ metric.value }}</strong>
-      <span class="highlight-label">{{ metric.label }}</span>
-    </a>
-  {% endfor %}
-</nav>
+<section class="home-section" aria-labelledby="measurements">
+  <div class="section-heading"><h2 id="measurements" data-language-anchor>{{ labels.highlights_label }}</h2></div>
+  <div class="highlights-strip">
+    {% for metric in labels.highlights %}
+      <a class="highlight-card" href="{{ metric.href | relative_url }}">
+        <strong class="highlight-label">{{ metric.label }}</strong>
+        <span class="highlight-value">{{ metric.value }}</span>
+        <span class="highlight-detail">{{ metric.detail }}</span>
+      </a>
+    {% endfor %}
+  </div>
+</section>
 {% endif %}
 
 <section class="home-section" aria-labelledby="selected-publications">

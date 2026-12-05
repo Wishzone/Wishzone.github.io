@@ -20,6 +20,9 @@ en:
   contact: Contact
   language: Language
   navigation: Main navigation
+  nav_about: About
+  nav_projects: Projects
+  nav_publications: Publications
   page_sections: On this page
   skip: Skip to content
   theme: Dark mode
@@ -36,22 +39,19 @@ en:
   affiliation: Beihang University
   degree_line: M.S. student · Information and Communication Engineering
   location: China
-  title: Aerospace information systems and time transfer
-  intro: I build and measure FPGA-based radio systems that extend a shared time and frequency reference to nodes with limited GNSS reception. I also study how distributed nodes coordinate sensing and how edge devices and servers share model inference.
-  highlights_label: Key research highlights
+  title: Wireless time transfer and embedded sensing
+  intro: I build FPGA radios to study how two devices can keep time together when only one receives a satellite timing signal. I design the timing hardware and measure the difference between clock outputs on the bench.
+  phd_interest: I’m seeking PhD opportunities in wireless synchronization and measurement.
+  highlights_label: Selected measurements
   highlights:
     - value: "99.1 ps"
-      label: Station 1PPS bench SD (SR620)
+      label: Reference station vs. lab clock
+      detail: Standard deviation of the time difference between pulse outputs across 1,800 readings.
       href: /portfolio/pwts/#pwts
     - value: "162.8 ps"
-      label: Wireless sync SD (EFTF 2026)
+      label: Indoor wireless link
+      detail: Standard deviation of the time offset over 5,000 seconds in the EFTF line-of-sight experiment.
       href: /portfolio/pwts/#eftf-2026
-    - value: "2 papers"
-      label: EFTF & IEEE IFCS 2026 (1st author)
-      href: /publications/
-    - value: "2 patents"
-      label: Granted CN patents · TI Cup Grand Prize
-      href: /publications/#patents
   email: Email
   personal_site: Personal website
   selected: Other projects
@@ -96,6 +96,9 @@ zh:
   contact: 联系
   language: 语言
   navigation: 主导航
+  nav_about: 关于我
+  nav_projects: 研究项目
+  nav_publications: 论文与荣誉
   page_sections: 本页目录
   skip: 跳到正文
   theme: 深色模式
@@ -112,22 +115,19 @@ zh:
   affiliation: 北京航空航天大学
   degree_line: 信息与通信工程 · 硕士研究生
   location: 中国
-  title: 空天信息系统与时频传递
-  intro: 我搭建并测量基于 FPGA 的无线电系统，研究如何将统一的时频基准延伸到 GNSS 信号受限的节点。我也关注分布式节点的传感协同，以及边缘设备与服务器之间的模型推理分工。
-  highlights_label: 研究指标与成果概览
+  title: 无线时间传递与嵌入式传感
+  intro: 我用 FPGA 搭建无线电样机，研究当两台设备中只有一台能接收卫星授时信号时，如何让它们保持同步。我设计授时硬件，并在台架上测量两个时钟输出之间的时间差。
+  phd_interest: 我正在申请博士项目，希望继续研究无线时钟同步与精密测量。
+  highlights_label: 代表性测量结果
   highlights:
     - value: "99.1 ps"
-      label: 主站 1PPS 台架标准差（SR620）
+      label: 主站与实验室参考时钟
+      detail: 两路秒脉冲输出的时间差标准差，按台架上连续 1,800 个读数计算。
       href: /zh/portfolio/pwts/#pwts
     - value: "162.8 ps"
-      label: 无线时间同步标准差（EFTF 2026）
+      label: 室内无线链路
+      detail: EFTF 室内视距实验中，两节点在 5,000 秒内的时间偏差标准差。
       href: /zh/portfolio/pwts/#eftf-2026
-    - value: "2 篇论文"
-      label: EFTF 与 IEEE IFCS 2026（第一作者）
-      href: /zh/publications/
-    - value: "2 项专利"
-      label: 已授权中国专利 · TI 杯全国最高奖
-      href: /zh/publications/#patents
   email: 电子邮件
   personal_site: 个人网站
   selected: 其他项目

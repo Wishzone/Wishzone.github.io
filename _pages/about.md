@@ -5,7 +5,7 @@ header:
   image: research/pwts-assembly.webp
 permalink: /
 title: "Shirong Wei"
-description: "Shirong Wei’s academic homepage with projects and publications in aerospace information systems, time transfer, and distributed computing."
+description: "Shirong Wei is a master’s student at Beihang University working on wireless clock synchronization, FPGA timing hardware, and embedded sensing."
 ---
 
 {% include academic-home.html %}

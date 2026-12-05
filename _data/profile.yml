@@ -1,11 +1,11 @@
 en:
-  introduction: I am a master’s student at Beihang University. I build FPGA-based radio prototypes for wireless time transfer and study how distributed systems coordinate sensing and inference.
+  introduction: At Beihang I work on wireless clock synchronization with Professor Chuang Shi. I build radio prototypes and compare their timing outputs with a time interval counter. My other projects include recording motion across wireless sensors and sharing language-model inference between a client and a server.
   research: Research interests
   research_interests:
-    - Aerospace information systems
-    - Time and frequency transfer
-    - Distributed edge models
-    - Distributed systems
+    - Satellite and wireless time transfer
+    - FPGA timestamping
+    - Wireless inertial sensing
+    - Distributed model inference
   education: Education
   programmes: Academic exchange
   view_certificate: View certificate
@@ -13,13 +13,13 @@ en:
   entry: entry
   advisor: Advisor
 zh:
-  introduction: 我目前在北京航空航天大学攻读硕士学位，主要搭建基于 FPGA 的无线时频传递原型，也关注分布式系统中的传感协同与模型推理。
+  introduction: 我在北京航空航天大学师从施闯教授，研究无线时钟同步。我搭建无线电样机，用时间间隔计数器比较时钟输出。其他项目包括多节点惯性数据采集，以及由客户端和服务器协同完成语言模型推理。
   research: 研究方向
   research_interests:
-    - 空天信息系统
-    - 时频传递
-    - 分布式边缘模型
-    - 分布式系统
+    - 卫星与无线时频传递
+    - FPGA 硬件时间戳
+    - 无线惯性传感
+    - 分布式模型推理
   education: 教育经历
   programmes: 学术交流
   view_certificate: 展开参加证明

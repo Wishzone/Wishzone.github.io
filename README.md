@@ -9,8 +9,8 @@ Jekyll 站点，展示无线时间同步、网络化感知与边缘推理方向�
 - 修改项目摘要、进展或关键词时，编辑 [项目资料](_data/projects.yml) 对应项目的两种语言。
 - 修改项目正文时，对照编辑 `_portfolio/<slug>.md` 和 `_portfolio/zh/<slug>.md`，共用 `project_key`。
 - 研究照片放在 `images/research/`，图片尺寸、替代文字和双语图注放在 [照片资料](_data/research_photos.yml)。项目资料中的 `photos` 决定详情页图集，首页重点项目通过 `cover` 选择封面。
-- 亚纳秒无线连续时频溯源系统沿用 `pwts` 项目路径，四版样机的开发历程在 [开发历程资料](_data/pwts_development.yml)。主站实测位于项目页的 `#pwts`。WMU 的 WTSIMU、采集台架实测和 Hider 分别通过 `#wtsimu`、`#wtsimu-data`、`#hider` 定位。
-- 首页成果摘要、`/publications/` 双语论文与荣誉页和时频项目的论文海报共用 [会议成果](_data/timing_research.yml)。海报 PDF 取自 `/Data/Figure/Poster.pdf` 的第 1、2 页，站内按会议提供单页版本。两组会议实验图、OFDM 导频相位示意图、方案图和三幅应用场景图（含通感融合）选自 `/Data/Figure/figure`，应用场景插图注明由 AI 生成；论文条目附带一键复制 BibTeX。
+- 基于卫星参考的无线时间传递项目沿用 `pwts` 项目路径，四版样机的开发历程在 [开发历程资料](_data/pwts_development.yml)。主站实测位于项目页的 `#pwts`。WMU 的 WTSIMU、采集台架实测和 Hider 分别通过 `#wtsimu`、`#wtsimu-data`、`#hider` 定位。
+- 首页成果摘要、`/publications/` 双语论文与荣誉页和时频项目的论文海报共用 [会议成果](_data/timing_research.yml)。海报 PDF 取自 `/Data/Figure/Poster.pdf` 的第 1、2 页，站内按会议提供单页版本。两组会议实验图、OFDM 导频相位示意图和方案图选自 `/Data/Figure/figure`。EFTF 会议论文和 IFCS 口头报告各自提供对应类型的 BibTeX。
 - 「论文与荣誉」的授权专利维护在 [专利条目](_data/patents.yml)，其中申请号、专利号和授权公告号分别记录。
 - 两个项目的实测和 CSV 汇总共用 [实测数据](_data/measurements.yml)，页面文字在 [双语说明](_data/measurement_text.yml)。原测量页地址会跳转至对应项目。首页与论文与荣誉页共用 [荣誉条目](_data/honors.yml)。
 - 主站 1PPS 对比同时提供采集序号、轮次内累计计时和实测时间差的逐点 CSV。2026-12-01 数据采用 `wpt.wishzone.top` 正在采集的轮次导出时最后 1800 个样本，图表及汇总均按这个固定窗口生成。

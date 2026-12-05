@@ -46,9 +46,9 @@
         {{ display_name | escape }}
       </a>
       <nav class="site-nav" aria-label="{{ labels.navigation }}">
-        <a href="{{ localized_about | relative_url }}"{% if page.url == localized_about %} aria-current="page"{% endif %}>{{ labels.about }}</a>
-        <a href="{{ localized_projects | relative_url }}"{% if page.url == localized_projects %} aria-current="page"{% elsif page.project_key %} aria-current="true"{% endif %}>{{ labels.projects }}</a>
-        <a href="{{ localized_publications | relative_url }}"{% if page.url == localized_publications %} aria-current="page"{% endif %}>{{ labels.publications | escape }}</a>
+        <a href="{{ localized_about | relative_url }}"{% if page.url == localized_about %} aria-current="page"{% endif %}>{{ labels.nav_about }}</a>
+        <a href="{{ localized_projects | relative_url }}"{% if page.url == localized_projects %} aria-current="page"{% elsif page.project_key %} aria-current="true"{% endif %}>{{ labels.nav_projects }}</a>
+        <a href="{{ localized_publications | relative_url }}"{% if page.url == localized_publications %} aria-current="page"{% endif %}>{{ labels.nav_publications }}</a>
         <a href="{{ localized_home | relative_url }}#contact">{{ labels.contact }}</a>
       </nav>
       <div class="header-controls">
